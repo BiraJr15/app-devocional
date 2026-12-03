@@ -1,6 +1,6 @@
 // Tela Leitura do dia: 5 passos, um por vez.
 import { el, irPara, getEstado, setEstado, livroAtual, avisar } from "../app.js";
-import { concluirLeitura, capituloTerminado } from "../core/progresso.js";
+import { concluirLeitura, capituloTerminado, sequenciaDeDias } from "../core/progresso.js";
 import { textoDuvida } from "../core/duvida.js";
 
 const TOTAL = 5;
@@ -102,7 +102,9 @@ function concluir(leitura, livro, voltar) {
     avisar("Respostas atualizadas.");
     return irPara(voltar);
   }
-  avisar(cap ? `Você terminou o capítulo ${cap} de ${livro.nome}!` : "Leitura concluída. Até amanhã!");
+  const seq = sequenciaDeDias(novo, new Date());
+  const extra = seq >= 2 ? ` ${seq} dias seguidos!` : "";
+  avisar(cap ? `Você terminou o capítulo ${cap} de ${livro.nome}!${extra}` : `Leitura concluída.${extra || " Até amanhã!"}`);
   irPara("inicio");
 }
 

@@ -2,6 +2,7 @@
 import { el, irPara, getEstado, livroAtual, getVisitaAnterior } from "../app.js";
 import {
   META_SEMANAL, proximaLeitura, progressoLivro, diasDaSemana, saudacao, leiturasDeHoje,
+  sequenciaDeDias, mensagemSequencia,
 } from "../core/progresso.js";
 import { proximoLivro } from "../core/plano.js";
 
@@ -33,6 +34,7 @@ export function render(raiz) {
           ),
         ),
       ),
+      mensagemDaSequencia(estado, livro, hoje),
     ),
     el("section", { class: "progresso", "aria-label": "Progresso no livro" },
       el("div", { class: "linha" },
@@ -74,4 +76,9 @@ function feitaHoje(leitura) {
     el("p", {}, "Feita hoje: ", el("span", { class: "sem-quebra" }, leitura.ref)),
     el("button", { class: "link", onclick: () => irPara("leitura", { id: leitura.id, passo: 4, voltar: "inicio" }) }, "Editar respostas"),
   );
+}
+
+function mensagemDaSequencia(estado, livro, hoje) {
+  const texto = mensagemSequencia(sequenciaDeDias(estado, hoje), leiturasDeHoje(livro, estado, hoje).length > 0);
+  return texto && el("p", { class: "sequencia" }, texto);
 }

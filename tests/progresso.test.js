@@ -114,3 +114,35 @@ test("leiturasDeHoje lista o que foi concluído hoje, na ordem do livro", () => 
   assert.deepEqual(leiturasDeHoje(livro, e, dia(24, 22)).map((l) => l.id), ["fa-02", "fa-03"]);
   assert.deepEqual(leiturasDeHoje(livro, e, dia(25)), []);
 });
+
+import { sequenciaDeDias, mensagemSequencia } from "../js/core/progresso.js";
+
+test("sequência conta dias seguidos até hoje", () => {
+  const e = com(["fa-01", 21], ["fa-02", 22], ["fa-03", 23], ["fa-04", 24]);
+  assert.equal(sequenciaDeDias(e, dia(24, 22)), 4);
+});
+
+test("sequência continua viva se ainda não leu hoje, mas leu ontem", () => {
+  const e = com(["fa-01", 22], ["fa-02", 23]);
+  assert.equal(sequenciaDeDias(e, dia(24, 8)), 2);
+});
+
+test("sequência zera depois de um dia sem leitura", () => {
+  assert.equal(sequenciaDeDias(com(["fa-01", 21], ["fa-02", 22]), dia(24)), 0);
+  assert.equal(sequenciaDeDias(estadoInicial(), dia(24)), 0);
+});
+
+test("sequência atravessa a virada do mês", () => {
+  let e = estadoInicial();
+  e = concluirLeitura(e, "fa-01", resp("x"), new Date(2026, 10, 30, 9));
+  e = concluirLeitura(e, "fa-02", resp("x"), new Date(2026, 11, 1, 9));
+  assert.equal(sequenciaDeDias(e, new Date(2026, 11, 1, 20)), 2);
+});
+
+test("mensagens da sequência só encorajam, nunca culpam", () => {
+  assert.equal(mensagemSequencia(0, false), null);
+  assert.equal(mensagemSequencia(1, true), "Primeiro dia da sequência. Volte amanhã!");
+  assert.equal(mensagemSequencia(5, true), "5 dias seguidos. Continue assim!");
+  assert.equal(mensagemSequencia(1, false), "1 dia seguido. Faça a leitura de hoje para continuar.");
+  assert.equal(mensagemSequencia(4, false), "4 dias seguidos. Faça a leitura de hoje para continuar.");
+});

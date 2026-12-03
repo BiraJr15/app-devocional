@@ -214,3 +214,19 @@ textarea::placeholder, input::placeholder { color: #9AA3AF; }
 #app.tela-inicio .bolinha { width: clamp(1.5rem, min(4.2dvh, 9.5vw), 2.25rem); height: clamp(1.5rem, min(4.2dvh, 9.5vw), 2.25rem); }
 #app.tela-inicio .barra { height: clamp(.55rem, 1.1dvh, .8rem); }
 #app.tela-inicio .atalhos button { min-height: clamp(3rem, 8dvh, 4.25rem); }
+
+.sequencia {
+  margin: .55rem 0 0;
+  font-size: .9rem;
+  color: var(--laranja-claro);
+}
+
+/* Telas baixas (celulares pequenos): aperta um pouco para continuar sem rolagem */
+@media (max-height: 700px) {
+  #app.tela-inicio { gap: .45rem; padding-top: .75rem; padding-bottom: .75rem; }
+  #app.tela-inicio .saudacao { font-size: 1.35rem; }
+  #app.tela-inicio .hoje { padding: .85rem 1.1rem; }
+  #app.tela-inicio .hoje .titulo { margin-bottom: .65rem; }
+  #app.tela-inicio .atalhos button { min-height: 2.75rem; }
+  .sequencia { margin-top: .35rem; font-size: .85rem; }
+}
