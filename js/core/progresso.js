@@ -87,3 +87,26 @@ export function leiturasDeHoje(livro, estado, hoje) {
   const hojeTexto = dataLocal(hoje);
   return livro.leituras.filter((l) => estado.concluidas[l.id]?.data === hojeTexto);
 }
+
+// Quantos dias seguidos com leitura, terminando hoje.
+// Se ainda não leu hoje mas leu ontem, a sequência continua valendo.
+export function sequenciaDeDias(estado, hoje) {
+  const dias = new Set(Object.values(estado.concluidas).map((c) => c.data));
+  const d = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate());
+  if (!dias.has(dataLocal(d))) d.setDate(d.getDate() - 1);
+  let total = 0;
+  while (dias.has(dataLocal(d))) {
+    total++;
+    d.setDate(d.getDate() - 1);
+  }
+  return total;
+}
+
+// Mensagem só para encorajar. Sem sequência, não mostra nada (nunca culpa).
+export function mensagemSequencia(dias, leuHoje) {
+  if (dias === 0) return null;
+  if (leuHoje) {
+    return dias === 1 ? "Primeiro dia da sequência. Volte amanhã!" : `${dias} dias seguidos. Continue assim!`;
+  }
+  return `${dias} ${dias === 1 ? "dia seguido" : "dias seguidos"}. Faça a leitura de hoje para continuar.`;
+}
