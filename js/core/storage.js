@@ -1,16 +1,29 @@
 // Guarda o estado do app no próprio aparelho (localStorage).
 const CHAVE = "devocional:v1";
 
+// v2 acrescentou "avulsas" e "desafios". Estados antigos ganham esses campos
+// vazios ao carregar; nada do que já existia muda.
 export function estadoInicial() {
-  return { versao: 1, livroAtual: "Mateus", ultimaVisita: null, concluidas: {}, revisoes: {} };
+  return {
+    versao: 1, livroAtual: "Mateus", ultimaVisita: null, concluidas: {}, revisoes: {},
+    avulsas: [], desafios: {},
+  };
 }
 
 function ehObjeto(v) {
   return v !== null && typeof v === "object" && !Array.isArray(v);
 }
 
+function avulsaValida(a) {
+  return ehObjeto(a) && typeof a.id === "string" && typeof a.oque === "string"
+    && /^\d{4}-\d{2}-\d{2}$/.test(a.data ?? "");
+}
+
 function valido(e) {
-  return ehObjeto(e) && e.versao === 1 && ehObjeto(e.concluidas);
+  if (!(ehObjeto(e) && e.versao === 1 && ehObjeto(e.concluidas))) return false;
+  if (e.avulsas !== undefined && !(Array.isArray(e.avulsas) && e.avulsas.every(avulsaValida))) return false;
+  if (e.desafios !== undefined && !ehObjeto(e.desafios)) return false;
+  return true;
 }
 
 // Lê o localStorage dentro do try: em alguns navegadores, só acessar já dá erro.

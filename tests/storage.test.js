@@ -12,9 +12,10 @@ function storeFalso() {
   };
 }
 
-test("estadoInicial tem os campos padrão", () => {
+test("estadoInicial tem os campos padrão (v2 só acrescenta avulsas e desafios)", () => {
   assert.deepEqual(estadoInicial(), {
     versao: 1, livroAtual: "Mateus", ultimaVisita: null, concluidas: {}, revisoes: {},
+    avulsas: [], desafios: {},
   });
 });
 
@@ -85,4 +86,44 @@ test("dados danificados são guardados numa cópia antes de serem substituídos"
 test("carregarComAviso sem problema não avisa", () => {
   const s = storeFalso();
   assert.equal(carregarComAviso(s).recuperado, false);
+});
+
+
+// Estado no formato salvo hoje no celular (antes da v2): nada pode mudar ao carregar.
+const ESTADO_ATUAL = {
+  versao: 1, livroAtual: "Mateus", ultimaVisita: "2026-12-26",
+  concluidas: {
+    "mt-01": { data: "2026-11-24", respostas: { aconteceu: "A família de Jesus", aprendi: "Deus cumpre promessas", praticar: "Confiar", versiculo: "Mt 1:21" } },
+    "mt-02": { data: "2026-11-25", respostas: { aconteceu: "Nascimento", aprendi: "Emanuel", praticar: "Obedecer", versiculo: "" } },
+  },
+  revisoes: { "2026-11-22": "Semana boa" },
+};
+
+test("migração v2: estado atual carrega com todos os dados intactos", () => {
+  const s = storeFalso();
+  s.setItem("devocional:v1", JSON.stringify(ESTADO_ATUAL));
+  const { estado, recuperado } = carregarComAviso(s);
+  assert.equal(recuperado, false);
+  for (const campo of Object.keys(ESTADO_ATUAL)) {
+    assert.deepEqual(estado[campo], ESTADO_ATUAL[campo], `campo ${campo} mudou`);
+  }
+  assert.deepEqual(estado.avulsas, []);
+  assert.deepEqual(estado.desafios, {});
+});
+
+test("migração v2: backup antigo importa com todos os dados intactos", () => {
+  const e = importarEstado(JSON.stringify(ESTADO_ATUAL));
+  for (const campo of Object.keys(ESTADO_ATUAL)) assert.deepEqual(e[campo], ESTADO_ATUAL[campo]);
+  assert.deepEqual(e.avulsas, []);
+});
+
+test("backup com avulsas e desafios ida e volta", () => {
+  const e = { ...estadoInicial(), avulsas: [{ id: "av-1", oque: "Efésios 1-6", data: "2026-12-20", motivo: "Pregação do pastor", anotacao: "", versiculo: "", criadoEm: "2026-12-20" }], desafios: { "mt-03": "2026-11-26" } };
+  assert.deepEqual(importarEstado(exportarEstado(e)), e);
+});
+
+test("backup com avulsas em formato errado é recusado", () => {
+  for (const extra of ['"avulsas":{}', '"avulsas":[{"oque":"x"}]', '"desafios":[]']) {
+    assert.throws(() => importarEstado(`{"versao":1,"concluidas":{},${extra}}`), { message: "Arquivo de backup inválido" });
+  }
 });

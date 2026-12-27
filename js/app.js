@@ -15,11 +15,12 @@ export function getEstado() {
   return estado;
 }
 
+// Devolve true se salvou no aparelho (telas com formulário só fecham quando salvou).
 export function setEstado(novo) {
   estado = novo;
-  if (!salvarEstado(estado)) {
-    avisar("Não foi possível salvar neste aparelho. Exporte seu diário para não perder.");
-  }
+  const ok = salvarEstado(estado);
+  if (!ok) avisar("Não foi possível salvar neste aparelho. Exporte seu diário para não perder.");
+  return ok;
 }
 
 export function livroAtual() {
