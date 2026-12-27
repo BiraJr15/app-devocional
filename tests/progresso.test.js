@@ -143,8 +143,8 @@ test("mensagens da sequência só encorajam, nunca culpam", () => {
   assert.equal(mensagemSequencia(0, false), null);
   assert.equal(mensagemSequencia(1, true), "Primeiro dia da sequência. Volte amanhã!");
   assert.equal(mensagemSequencia(5, true), "5 dias seguidos. Continue assim!");
-  assert.equal(mensagemSequencia(1, false), "1 dia seguido. Faça a leitura de hoje para continuar.");
-  assert.equal(mensagemSequencia(4, false), "4 dias seguidos. Faça a leitura de hoje para continuar.");
+  assert.equal(mensagemSequencia(1, false), "1 dia seguido. Leia hoje para continuar.");
+  assert.equal(mensagemSequencia(4, false), "4 dias seguidos. Leia hoje para continuar.");
 });
 
 import { oQueFoiLidoNoDia, leuNoDia, dataDoDiaDaSemana } from "../js/core/progresso.js";

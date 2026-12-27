@@ -1,23 +1,29 @@
 // Guarda os arquivos do app para funcionar sem internet.
 // Ao mudar qualquer arquivo, aumente a versão do CACHE (ex.: devocional-v2).
 // Ao criar um arquivo novo, inclua-o na lista ARQUIVOS (o teste avisa se esquecer).
-const CACHE = "devocional-v7";
+const CACHE = "devocional-v8";
 const ARQUIVOS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./css/style.css",
   "./js/app.js",
-  "./js/ui/diario.js",
-  "./js/ui/inicio.js",
-  "./js/ui/leitura.js",
-  "./js/ui/revisao.js",
+  "./js/core/avulsas.js",
   "./js/core/busca.js",
   "./js/core/datas.js",
+  "./js/core/devocional.js",
   "./js/core/duvida.js",
   "./js/core/plano.js",
   "./js/core/progresso.js",
   "./js/core/storage.js",
+  "./js/ui/avulsa.js",
+  "./js/ui/diario.js",
+  "./js/ui/inicio.js",
+  "./js/ui/leitura.js",
+  "./js/ui/outras.js",
+  "./js/ui/plano.js",
+  "./js/ui/revisao.js",
+  "./conteudo/devocionais-mateus.js",
   "./conteudo/livros.js",
   "./conteudo/mateus.js",
   "./icons/icon-192.png",

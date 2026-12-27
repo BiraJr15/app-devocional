@@ -3,6 +3,15 @@
 App pessoal de devocional diário, companheiro da Bíblia de Estudo NVT.
 Cada dia tem 5 passos curtos: contexto, leitura na sua Bíblia, uma palavra explicada, 3 perguntas e oração.
 
+## O que o app faz
+
+- **Início:** saudação, devocional do dia (recolhido; toque para ler), leitura de hoje, semana (toque num dia para ver o que leu), dias seguidos 🔥, progresso e atalhos.
+- **Leitura do dia em 5 passos:** Antes de ler, Ler, Entender, Responder e Orar.
+- **Plano de leitura:** as 65 leituras de Mateus, o que já foi lido e "você está aqui". O plano não acumula atraso.
+- **Li outra coisa / Outras leituras:** leituras fora do plano (ex.: pregação do pastor). Contam para a semana e para os dias seguidos, mas não avançam o plano.
+- **Meu diário:** leituras do plano e avulsas, com busca sem acento, desafios cumpridos e backup.
+- **Revisão da semana.**
+
 ## Como o projeto está organizado
 
 | Pasta | O que tem |
@@ -10,7 +19,7 @@ Cada dia tem 5 passos curtos: contexto, leitura na sua Bíblia, uma palavra expl
 | `index.html`, `css/` | A página e o visual |
 | `js/core/` | As regras do app (datas, progresso, salvamento, busca). Tudo tem teste |
 | `js/ui/` | As telas: Início, Leitura, Diário e Revisão |
-| `conteudo/` | O plano de leitura. `livros.js` tem a ordem dos livros; cada livro é um arquivo |
+| `conteudo/` | O plano de leitura. `livros.js` tem a ordem dos livros; cada livro é um arquivo. `devocionais-mateus.js` tem um devocional por leitura |
 | `sw.js`, `manifest.webmanifest`, `icons/` | O que faz o app funcionar offline e ser instalado no celular |
 | `tests/` | Testes automáticos |
 | `docs/` | O desenho do app e o plano de construção |

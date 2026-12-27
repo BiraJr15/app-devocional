@@ -130,5 +130,5 @@ export function mensagemSequencia(dias, leuHoje) {
   if (leuHoje) {
     return dias === 1 ? "Primeiro dia da sequência. Volte amanhã!" : `${dias} dias seguidos. Continue assim!`;
   }
-  return `${dias} ${dias === 1 ? "dia seguido" : "dias seguidos"}. Faça a leitura de hoje para continuar.`;
+  return `${dias} ${dias === 1 ? "dia seguido" : "dias seguidos"}. Leia hoje para continuar.`;
 }
