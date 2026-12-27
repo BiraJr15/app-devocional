@@ -1,5 +1,5 @@
 // Tela Início: saudação, devocional do dia, leitura de hoje, semana e progresso.
-import { el, irPara, getEstado, setEstado, livroAtual, getVisitaAnterior, avisar } from "../app.js";
+import { el, irPara, getEstado, tentarSalvar, livroAtual, getVisitaAnterior, avisar } from "../app.js";
 import {
   META_SEMANAL, proximaLeitura, progressoLivro, diasDaSemana, saudacao, leiturasDeHoje,
   sequenciaDeDias, mensagemSequencia, leuNoDia, oQueFoiLidoNoDia, dataDoDiaDaSemana,
@@ -16,7 +16,9 @@ const DIAS_EXTENSO = ["Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta
 let devocionalAberto = false;
 let diaSelecionado = null;
 
-export function render(raiz) {
+export function render(raiz, params = {}) {
+  // O dia tocado na semana só continua aberto enquanto você mexe na semana.
+  if (!params.manterDia) diaSelecionado = null;
   const estado = getEstado();
   const livro = livroAtual();
   const hoje = new Date();
@@ -30,12 +32,13 @@ export function render(raiz) {
     el("h1", { class: "saudacao" }, saudacao({ ...estado, ultimaVisita: getVisitaAnterior() }, hoje)),
     dev && cartaoDevocional(dev, estado),
     leitura ? cartaoHoje(leitura) : cartaoFim(livro),
-    leiturasDeHoje(livro, estado, hoje).map(feitaHoje),
+    feitaHoje(leiturasDeHoje(livro, estado, hoje)),
     el("section", { class: "bloco-semana", "aria-label": "Sua semana" },
       el("div", { class: "linha" },
         el("h2", {}, "Esta semana"),
         el("span", { class: "leve" }, `${dias.filter(Boolean).length} de ${META_SEMANAL} dias`),
       ),
+      el("div", { class: "semana-area" },
       el("div", { class: "semana" },
         dias.map((feito, i) => {
           const data = dataDoDiaDaSemana(hoje, i);
@@ -43,14 +46,16 @@ export function render(raiz) {
             class: `dia${i === hoje.getDay() ? " hoje-marcado" : ""}${diaSelecionado === data ? " selecionado" : ""}`,
             "aria-label": `${DIAS_EXTENSO[i]}, ${dataCurta(data)}: ${feito ? "teve leitura" : "sem leitura"}. Toque para ver.`,
             "aria-pressed": diaSelecionado === data ? "true" : "false",
-            onclick: () => { diaSelecionado = diaSelecionado === data ? null : data; irPara("inicio"); },
+            onclick: () => { diaSelecionado = diaSelecionado === data ? null : data; irPara("inicio", { manterDia: true }); },
           },
             el("span", { class: `bolinha${feito ? " feita" : ""}`, "aria-hidden": "true" }),
             el("span", { "aria-hidden": "true" }, NOMES_DIAS[i]),
           );
         }),
       ),
-      diaSelecionado ? detalheDoDia(livro, estado, diaSelecionado) : sequencia(estado, hoje),
+      diaSelecionado && detalheDoDia(livro, estado, diaSelecionado),
+      ),
+      sequencia(estado, hoje),
     ),
     el("section", { class: "progresso", "aria-label": "Progresso no livro" },
       el("div", { class: "linha" },
@@ -85,8 +90,13 @@ function cartaoDevocional({ leitura, devocional: d }, estado) {
   const caixa = el("input", { type: "checkbox", id: "desafio-feito" });
   caixa.checked = cumprido;
   caixa.addEventListener("change", () => {
-    setEstado(marcarDesafio(getEstado(), leitura.id, caixa.checked, new Date()));
-    avisar(caixa.checked ? "Desafio cumprido!" : "Desafio desmarcado.");
+    // Só confirma se salvou no aparelho; se não salvou, desfaz a marcação.
+    if (tentarSalvar(marcarDesafio(getEstado(), leitura.id, caixa.checked, new Date()))) {
+      avisar(caixa.checked ? "Desafio cumprido!" : "Desafio desmarcado.");
+    } else {
+      caixa.checked = !caixa.checked;
+      avisar("Não foi possível salvar neste aparelho. Tente de novo.");
+    }
   });
 
   return el("section", { class: "devocional aberto", "aria-label": "Devocional do dia" },
@@ -122,10 +132,15 @@ function cartaoFim(livro) {
   );
 }
 
-function feitaHoje(leitura) {
+// Uma linha só, mesmo com mais de uma leitura no dia (as outras ficam no diário).
+function feitaHoje(leituras) {
+  if (!leituras.length) return null;
+  const ultima = leituras.at(-1);
+  const refs = leituras.length === 1 ? ultima.ref : `${leituras.length} leituras de ${ultima.ref.split(" ")[0]}`;
   return el("div", { class: "feita-hoje" },
-    el("p", {}, "Feita hoje: ", el("span", { class: "sem-quebra" }, leitura.ref)),
-    el("button", { class: "link", onclick: () => irPara("leitura", { id: leitura.id, passo: 4, voltar: "inicio" }) }, "Editar respostas"),
+    el("p", {}, "Feita hoje: ", el("span", { class: "sem-quebra" }, refs)),
+    el("button", { class: "link", onclick: () => irPara(leituras.length === 1 ? "leitura" : "diario", { id: ultima.id, passo: 4, voltar: "inicio" }) },
+      leituras.length === 1 ? "Editar respostas" : "Ver no diário"),
   );
 }
 
@@ -146,10 +161,13 @@ function detalheDoDia(livro, estado, data) {
   return el("div", { class: "detalhe-dia", role: "status" },
     el("div", { class: "linha" },
       el("strong", {}, `${nome}, ${dataCurta(data)}`),
-      el("button", { class: "link", onclick: () => { diaSelecionado = null; irPara("inicio"); } }, "Fechar"),
+      el("button", { class: "link", onclick: () => irPara("inicio") }, "Fechar"),
     ),
     itens.length
-      ? itens.map((i) => el("p", {}, i.tipo === "plano" ? `${i.ref}: ${i.titulo}` : `${i.ref} (leitura avulsa)`))
+      ? [
+        ...itens.slice(0, 2).map((i) => el("p", {}, i.tipo === "plano" ? `${i.ref}: ${i.titulo}` : `${i.ref} (leitura avulsa)`)),
+        itens.length > 2 && el("p", { class: "leve" }, `E mais ${itens.length - 2} no diário.`),
+      ]
       : el("p", { class: "leve" }, "Nada registrado neste dia."),
   );
 }

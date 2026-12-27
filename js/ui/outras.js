@@ -10,7 +10,7 @@ export function render(raiz) {
 
   const desenhar = () => {
     const achadas = buscarAvulsas(todas, busca.value);
-    lista.replaceChildren(...(achadas.length ? achadas.map(cartao) : [el("p", { class: "vazio" },
+    lista.replaceChildren(...(achadas.length ? achadas.map((a) => cartao(a, "outras")) : [el("p", { class: "vazio" },
       todas.length ? "Nada encontrado com essa palavra." : "Nenhuma leitura avulsa ainda. Quando ler algo fora do plano, registre aqui.")]));
   };
   busca.addEventListener("input", desenhar);

@@ -3,7 +3,7 @@
 // Campos: titulo, guardar, reflexao (parágrafos), frase, desafio.
 export default {
   "mt-01": {
-    titulo: "Deus escreve com linhas tortas",
+    titulo: "Deus escreve certo por linhas tortas",
     guardar: "Mateus 1:1",
     reflexao: [
       "Senhor, confesso que eu pularia essa lista de nomes. Mas hoje percebi que ela fala de mim. Nela tem gente que errou feio, gente que veio de fora, gente esquecida. E mesmo assim, foi por essa família cheia de falhas que Jesus chegou ao mundo.",
@@ -54,7 +54,7 @@ export default {
     titulo: "Mudar de direção",
     guardar: "Mateus 3:2",
     reflexao: [
-      "Senhor, João não fazia rodeios. Ele dizia: mudem de direção, porque o Reino chegou. E as pessoas iam até o deserto para ouvir isso. Talvez porque, no fundo, todo mundo sabe que precisa mudar alguma coisa.",
+      "Senhor, João não fazia rodeios. Ele chamava o povo a mudar de direção, porque o Reino estava chegando. E as pessoas iam até o deserto para ouvir isso. Talvez porque, no fundo, todo mundo sabe que precisa mudar alguma coisa.",
       "Eu também sei. Tem hábitos, palavras e atitudes que não combinam com quem eu quero ser em ti. Às vezes eu me arrependo só no sentimento: fico triste, mas continuo no mesmo caminho. João fala de frutos, de mudança que aparece na vida.",
       "Hoje eu não quero só me sentir mal pelos meus erros. Quero dar um passo concreto na direção certa, mesmo que pequeno. Mostra-me qual é esse passo. E obrigado porque arrependimento não é um castigo: é um convite para voltar para casa.",
       "E se eu não souber por onde começar, quero começar pela confissão sincera, como o povo fazia no Jordão. Falar a verdade para ti já é um passo. Tu não te assustas com o que eu confesso. Tu esperas por isso para me ajudar a recomeçar.",
@@ -66,7 +66,7 @@ export default {
     titulo: "Amado antes de fazer qualquer coisa",
     guardar: "Mateus 3:17",
     reflexao: [
-      "Pai, antes de Jesus curar alguém, pregar um sermão ou fazer um milagre, tu disseste do céu: este é o meu Filho amado, em quem tenho prazer. O amor veio antes do trabalho.",
+      "Pai, antes de Jesus curar alguém, pregar um sermão ou fazer um milagre, a tua voz do céu declarou o teu amor e a tua alegria no Filho. O amor veio antes do trabalho.",
       "Eu vivo tentando merecer as coisas. No trabalho, em casa, até contigo. Parece que preciso provar o meu valor todos os dias. Hoje tu me lembras que, em Jesus, eu também sou filho. E que o teu amor não é um salário pelo que eu faço, é o ponto de partida.",
       "Que eu comece o meu dia assim: amado. Não para ficar parado, mas para trabalhar e servir a partir desse lugar de paz, e não da pressão de agradar. Obrigado por me chamares de filho.",
       "Quando alguém me criticar ou quando eu falhar, quero voltar a essa frase do céu. A minha identidade não muda com o resultado do dia. Ela está firmada no que tu disseste sobre mim em Jesus. Ajuda-me a acreditar nisso de verdade, e não só a saber.",
@@ -90,7 +90,7 @@ export default {
     titulo: "Largar as redes",
     guardar: "Mateus 4:19",
     reflexao: [
-      "Jesus, tu passaste pela praia e chamaste pescadores comuns. Não eram os mais estudados nem os mais religiosos. Tu disseste: venham comigo. E eles deixaram as redes na mesma hora.",
+      "Jesus, tu passaste pela praia e chamaste pescadores comuns. Não eram os mais estudados nem os mais religiosos. Tu os convidaste a te seguir. E eles deixaram as redes na mesma hora.",
       "Eu fico pensando nas minhas redes. Coisas que me prendem, que ocupam a minha atenção, que eu seguro com força porque me dão segurança. Talvez nem sejam ruins, como as redes de Pedro não eram. Mas às vezes elas ficam no caminho entre mim e ti.",
       "Tu não chamaste aqueles homens por causa do que eles eram, mas por causa do que tu ias fazer deles. Isso me dá esperança. Eu também sou comum, mas tu me chamas. Hoje eu quero soltar alguma rede e te seguir um pouco mais de perto.",
       "E quero lembrar que os primeiros discípulos não seguiram uma ideia, seguiram uma pessoa. Seguir Jesus é andar junto, aprender no caminho, errar e ser corrigido. Não preciso ter todas as respostas para dar o primeiro passo atrás de ti.",
@@ -102,7 +102,7 @@ export default {
     titulo: "Felizes do jeito de Deus",
     guardar: "Mateus 5:3",
     reflexao: [
-      "Senhor, o mundo me diz que feliz é quem tem, quem pode, quem aparece. Aí Jesus sobe no monte e diz o contrário: felizes são os que choram, os humildes, os que têm fome de justiça, os que buscam a paz.",
+      "Senhor, o mundo me diz que feliz é quem tem, quem pode, quem aparece. Aí Jesus sobe no monte e ensina o contrário: chama de felizes justamente quem chora, quem é humilde, quem tem fome de justiça e quem trabalha pela paz.",
       "Confesso que essa lista me assusta e me conforta ao mesmo tempo. Assusta porque mostra o quanto eu busco felicidade nos lugares errados. Conforta porque diz que, nos meus dias de choro e de fraqueza, eu não estou longe de ti. Pelo contrário: estou perto.",
       "Hoje eu quero aprender a ser feliz do teu jeito. Uma felicidade que não depende do saldo da conta nem da opinião dos outros, mas de estar contigo. Molda o meu coração para desejar o que tu chamas de bom.",
       "Quando eu chorar, quero lembrar que tu prometeste consolo. Quando eu for humilde, que eu saiba que não estou perdendo. Quando eu buscar a paz numa briga, que eu me lembre de que isso me torna parecido contigo. Essa é a felicidade que eu quero aprender.",
@@ -164,7 +164,7 @@ export default {
     reflexao: [
       "Pai, Jesus me ensina a orar em secreto. Não para impressionar, não para parecer espiritual, mas para estar contigo. Tu vês o que é feito escondido e te alegras com isso.",
       "Às vezes eu oro só com pressa ou só quando estou em apuros. E às vezes faço o bem pensando em quem vai ver. Hoje tu me lembras que o mais precioso acontece longe dos olhos dos outros: no quarto, no carro, na hora calma da manhã.",
-      "E Jesus ainda me deu um modelo: começar te chamando de Pai, desejar que o teu Reino venha, pedir o pão de cada dia, pedir perdão e perdoar. Simples assim. Ensina-me a orar desse jeito, com sinceridade, como um filho que conversa com o pai.",
+      "E Jesus ainda me deu um modelo: começar te chamando de Pai, desejar o teu Reino, pedir o sustento de hoje, pedir perdão e perdoar. Simples assim. Ensina-me a orar desse jeito, com sinceridade, como um filho que conversa com o pai.",
       "Hoje, antes de pedir qualquer coisa, quero só ficar alguns minutos contigo, em silêncio. Sem pressa, sem lista. Quero lembrar que tu és meu Pai e que gostas da minha companhia. A oração começa assim: estando perto.",
     ],
     frase: "Deus não precisa de palavras bonitas. Ele quer um coração sincero.",
@@ -175,7 +175,7 @@ export default {
     guardar: "Mateus 6:33",
     reflexao: [
       "Senhor, Jesus manda olhar para os passarinhos e para as flores do campo. Eles não ficam ansiosos, e tu cuidas deles. Quanto mais de mim, que sou teu filho.",
-      "Confesso que a ansiedade me visita com frequência. Contas, clientes, metas, futuro. Fico fazendo contas de cabeça às três da manhã. Jesus não diz que essas coisas não importam. Ele diz que tu sabes que eu preciso delas e que há uma ordem: buscar primeiro o teu Reino.",
+      "Confesso que a ansiedade me visita com frequência. Contas, clientes, metas, futuro. Fico fazendo contas de cabeça às três da manhã. Jesus não diz que essas coisas não importam. Ele diz que tu sabes do que eu preciso e que há uma ordem certa: o teu Reino vem antes de tudo.",
       "Hoje eu quero inverter a minha lista. Primeiro tu, depois o resto. E viver um dia de cada vez, porque o amanhã trará suas próprias preocupações. Entrego a ti o que está tirando o meu sono, e escolho confiar no teu cuidado.",
       "Ansiedade às vezes vem de tentar carregar sozinho o que tu nunca me pediste para carregar. O amanhã ainda não chegou, e tu já estás lá. Que eu faça a minha parte hoje com responsabilidade e deixe o resultado nas tuas mãos.",
     ],
@@ -186,7 +186,7 @@ export default {
     titulo: "Pedir, buscar, bater",
     guardar: "Mateus 7:7",
     reflexao: [
-      "Pai, Jesus me convida a pedir, buscar e bater. São verbos de quem insiste, de quem não desiste na primeira tentativa. E a promessa é clara: quem pede recebe, quem busca encontra, e para quem bate a porta se abre.",
+      "Pai, Jesus me convida a pedir, buscar e bater. São verbos de quem insiste, de quem não desiste na primeira tentativa. E a promessa é clara: tu respondes a quem pede, busca e bate à tua porta.",
       "Às vezes eu paro de orar por algo porque acho que estou incomodando, ou porque a resposta demora. Jesus diz que tu és um Pai bom, melhor do que qualquer pai humano. Se até nós sabemos dar coisas boas aos filhos, quanto mais tu.",
       "Hoje quero voltar a pedir aquilo que deixei de lado. Com confiança, não com exigência. E também quero olhar para mim antes de julgar os outros, como Jesus ensinou neste mesmo trecho. Que eu trate as pessoas como gostaria de ser tratado.",
       "E se a resposta for diferente do que eu pedi, quero confiar que tu sabes o que é melhor. Um bom pai às vezes diz não, às vezes diz espere. Mas nunca deixa de ouvir. Obrigado porque a minha oração sempre chega até ti.",
@@ -212,7 +212,7 @@ export default {
     reflexao: [
       "Jesus, aquele homem com lepra vivia afastado de todos. Ninguém encostava nele. E tu estendeste a mão e o tocaste antes mesmo de curá-lo. O toque já era cura.",
       "Às vezes eu me sinto como quem está do lado de fora: cansado, envergonhado, achando que não mereço chegar perto. Tu não esperas que eu esteja limpo para me tocar. Tu tocas para limpar.",
-      "E o oficial romano me ensina outra coisa: confiar na tua palavra, mesmo à distância. Ele disse: basta uma palavra. Hoje eu quero chegar perto de ti do jeito que estou, e confiar que a tua palavra tem poder sobre aquilo que me aflige.",
+      "E o oficial romano me ensina outra coisa: confiar na tua palavra, mesmo à distância. Ele sabia que uma palavra tua era suficiente. Hoje eu quero chegar perto de ti do jeito que estou, e confiar que a tua palavra tem poder sobre aquilo que me aflige.",
       "Também quero aprender a tocar como Jesus tocou. Existem pessoas perto de mim que se sentem invisíveis ou rejeitadas. Um gesto de atenção pode lembrar a elas que tu as vês. Que eu não passe direto por quem precisa de um pouco de cuidado.",
     ],
     frase: "Jesus não tem nojo das minhas feridas. Ele toca para curar.",
@@ -223,7 +223,7 @@ export default {
     guardar: "Mateus 8:26",
     reflexao: [
       "Senhor, os discípulos estavam no barco com Jesus e mesmo assim entraram em pânico com a tempestade. Ele estava dormindo, tranquilo, e eles gritando que iam morrer.",
-      "Eu me reconheço nessa cena. Tu estás comigo, mas quando o vento aperta, eu esqueço. Olho para as ondas, para o tamanho do problema, e parece que estou sozinho. Jesus pergunta: por que tanto medo? Não é uma bronca, é um convite para lembrar quem está no barco.",
+      "Eu me reconheço nessa cena. Tu estás comigo, mas quando o vento aperta, eu esqueço. Olho para as ondas, para o tamanho do problema, e parece que estou sozinho. Jesus pergunta a eles por que estavam com tanto medo. Não é uma bronca, é um convite para lembrar quem está no barco.",
       "Hoje eu quero trazer a minha tempestade para ti. Não preciso fingir que não tenho medo. Mas quero confiar que uma palavra tua acalma o vento. E se o vento não parar logo, que eu tenha paz sabendo que tu não sais do barco.",
       "Jesus também avisou neste trecho que segui-lo tem um custo e exige prioridade. Às vezes as tempestades chegam justamente quando estou fazendo o que tu pediste. Isso não quer dizer que eu errei o caminho. Quer dizer que preciso confiar mais em quem me colocou no barco.",
     ],
@@ -234,9 +234,9 @@ export default {
     titulo: "Chamado do jeito que eu estou",
     guardar: "Mateus 9:9",
     reflexao: [
-      "Jesus, tu passaste pela banca de Mateus, um cobrador de impostos que todo mundo desprezava, e disseste: siga-me. Ele levantou e foi. Depois fez até uma festa e convidou outros como ele.",
+      "Jesus, tu passaste pela banca de Mateus, um cobrador de impostos que todo mundo desprezava, e o chamaste para te seguir. Ele levantou e foi. Depois fez até uma festa e convidou outros como ele.",
       "Isso me emociona, porque Mateus escreveu este livro que eu estou lendo. O homem que ninguém queria virou a pessoa que contou a tua história. Tu não chamas quem já está pronto, tu chamas quem está precisando.",
-      "Jesus disse que veio para os doentes, não para os que se acham saudáveis. Que eu nunca me ache bom demais para precisar de ti. E que eu olhe para as pessoas que os outros desprezam com os teus olhos, porque tu também me chamaste quando eu não merecia.",
+      "Jesus explicou que veio como um médico, para quem sabe que está doente, e não para quem se acha saudável. Que eu nunca me ache bom demais para precisar de ti. E que eu olhe para as pessoas que os outros desprezam com os teus olhos, porque tu também me chamaste quando eu não merecia.",
       "E quero celebrar como Mateus celebrou. Ser chamado por ti é motivo de festa, não de vergonha. Que eu tenha alegria de contar aos outros o que tu fizeste por mim, do meu jeito simples, sem querer parecer melhor do que sou.",
     ],
     frase: "Ninguém está longe demais para ouvir o chamado de Jesus.",
@@ -258,7 +258,7 @@ export default {
     titulo: "Enviado com simplicidade",
     guardar: "Mateus 10:8",
     reflexao: [
-      "Jesus, tu enviaste os doze sem bagagem pesada, sem dinheiro sobrando, confiando que o Pai cuidaria deles. E disseste: vocês receberam de graça, deem de graça.",
+      "Jesus, tu enviaste os doze sem bagagem pesada, sem dinheiro sobrando, confiando que o Pai cuidaria deles. E lembraste que, como eles tinham recebido de graça, também deviam dar de graça.",
       "Eu às vezes acho que só posso falar de ti quando souber mais, quando tiver mais tempo, quando estiver melhor. Mas os doze eram pessoas comuns, aprendendo no caminho. O que eles tinham de mais importante era ter estado contigo.",
       "Tudo o que eu tenho de bom recebi de graça: perdão, vida, cuidado. Hoje eu quero devolver um pouco disso, de graça também. Pode ser uma ajuda, um conselho, uma escuta, uma palavra de fé. Usa-me do jeito simples que eu sou.",
       "Jesus também pediu que orássemos por mais trabalhadores. Talvez a resposta a essa oração comece em mim. Não preciso ir longe: minha casa, meu bairro e meus clientes são o meu campo. Ajuda-me a ser útil onde tu me colocaste. Que eu não espere estar perfeito para começar.",
@@ -270,7 +270,7 @@ export default {
     titulo: "Mais valioso que os pardais",
     guardar: "Mateus 10:31",
     reflexao: [
-      "Pai, Jesus fala de coragem usando uma imagem tão simples: os pardais. Eram vendidos por quase nada, e mesmo assim nenhum cai no chão sem que tu saibas. E ele completa: até os cabelos da minha cabeça estão contados.",
+      "Pai, Jesus fala de coragem usando uma imagem tão simples: os pardais. Eram vendidos por quase nada, e mesmo assim nenhum cai no chão sem que tu saibas. E ele completa dizendo que tu conheces até os detalhes da minha vida, como o número dos meus cabelos.",
       "Eu tenho medos que não conto para ninguém. Medo do que vão pensar, de falhar, de não dar conta, de perder o que construí. Jesus não diz que nunca vou enfrentar oposição. Ele diz que não preciso viver dominado pelo medo, porque estou nas mãos de alguém que cuida dos detalhes.",
       "Ele também fala do custo de segui-lo: colocá-lo antes de tudo, até antes da família e de mim mesmo. Isso parece pesado, mas é libertador. Quando tu estás em primeiro lugar, todo o resto encontra o seu lugar certo.",
       "E no fim, Jesus valoriza até um copo de água dado com amor. Nenhum gesto pequeno passa despercebido para ti. Hoje eu quero ser corajoso nas coisas grandes e fiel nas pequenas.",
@@ -282,7 +282,7 @@ export default {
     titulo: "Levar as dúvidas a Jesus",
     guardar: "Mateus 11:4",
     reflexao: [
-      "Senhor, João Batista, o homem corajoso do deserto, estava preso e começou a duvidar. Mandou perguntar a Jesus: és tu mesmo, ou devemos esperar outro? Até os gigantes da fé têm dias assim.",
+      "Senhor, João Batista, o homem corajoso do deserto, estava preso e começou a duvidar. Mandou perguntar a Jesus se ele era mesmo o Messias prometido. Até os gigantes da fé têm dias assim.",
       "Gosto da resposta de Jesus. Ele não brigou com João nem disse que ele era fraco. Mandou contar o que estava acontecendo: cegos vendo, doentes curados, pobres ouvindo boas notícias. E depois ainda elogiou João na frente de todos.",
       "Eu também tenho dúvidas. Às vezes por causa de orações que demoram, às vezes porque a vida aperta e eu me sinto preso como João. Tu me mostras hoje que posso levar as minhas dúvidas a ti, sem medo. Fé não é nunca duvidar. É levar a dúvida para o lugar certo.",
       "Quero olhar para o que tu já fizeste na minha vida, como Jesus mandou João olhar. Quando eu esquecer, que eu lembre das respostas que já recebi. Elas me ajudam a confiar nas que ainda vão chegar.",
@@ -294,8 +294,8 @@ export default {
     titulo: "Descanso para a alma",
     guardar: "Mateus 11:28",
     reflexao: [
-      "Jesus, esse convite parece escrito para mim. Venham a mim, todos os que estão cansados e sobrecarregados. Não é para os fortes nem para os que estão com tudo em ordem. É para os cansados.",
-      "Eu carrego muita coisa: trabalho, contas, decisões, a vontade de fazer tudo dar certo. Às vezes carrego até a religião como peso, como uma lista de coisas que preciso cumprir para te agradar. E tu dizes que o teu jugo é suave e o teu fardo é leve.",
+      "Jesus, esse convite parece escrito para mim. Tu chamas para perto de ti quem está cansado e carregando peso demais. Não é para os fortes nem para os que estão com tudo em ordem. É para os cansados.",
+      "Eu carrego muita coisa: trabalho, contas, decisões, a vontade de fazer tudo dar certo. Às vezes carrego até a religião como peso, como uma lista de coisas que preciso cumprir para te agradar. E tu dizes que andar contigo é leve e suave.",
       "O jugo era usado para dois bois puxarem juntos. Tu não me tiras do trabalho da vida, mas te colocas ao meu lado para puxar comigo. E me ensinas o teu ritmo: manso e humilde de coração. Não é o ritmo da pressa e da ansiedade.",
       "Hoje eu quero aceitar esse convite. Parar um pouco, entregar o que pesa e aprender contigo a viver mais leve. Descanso não é só dormir: é confiar que eu não estou sozinho carregando tudo.",
     ],
@@ -307,7 +307,7 @@ export default {
     guardar: "Mateus 12:7",
     reflexao: [
       "Pai, os fariseus estavam tão preocupados com as regras do sábado que esqueceram do mais importante: as pessoas. Criticaram discípulos com fome e não queriam que Jesus curasse um homem em sofrimento.",
-      "Jesus lembra uma frase dos profetas: tu queres misericórdia, não apenas sacrifícios. Isso me faz pensar na minha própria religiosidade. Às vezes eu me apego ao jeito certo de fazer as coisas e esqueço de amar quem está na minha frente.",
+      "Jesus lembra o que os profetas já ensinavam: tu preferes misericórdia a rituais vazios. Isso me faz pensar na minha própria religiosidade. Às vezes eu me apego ao jeito certo de fazer as coisas e esqueço de amar quem está na minha frente.",
       "Também me faz pensar no descanso. Tu criaste um dia de pausa como presente, não como peso. Eu vivo correndo, trabalhando até tarde, sempre disponível no celular. Talvez eu precise reaprender a descansar como algo que tu me deste por amor.",
       "Hoje quero escolher a misericórdia acima da regra e o cuidado acima da aparência. E quero separar um tempo de descanso de verdade, sem culpa, sabendo que isso também honra a ti. Quem descansa em ti volta ao trabalho com mais paz, e trata melhor as pessoas.",
     ],
@@ -318,7 +318,7 @@ export default {
     titulo: "O que transborda do coração",
     guardar: "Mateus 12:34",
     reflexao: [
-      "Senhor, Jesus diz que a boca fala do que o coração está cheio. As palavras não aparecem do nada. Elas transbordam do que eu guardo por dentro.",
+      "Senhor, Jesus ensina que as palavras saem do que enche o coração. As palavras não aparecem do nada. Elas transbordam do que eu guardo por dentro.",
       "Isso me faz pensar nas palavras que eu disse esta semana. Algumas foram boas: incentivei alguém, agradeci, orei. Outras não: reclamei, fui irônico, falei mal de alguém pelas costas. Elas mostram um pouco do que está dentro de mim.",
       "Jesus usa a imagem da árvore e do fruto. Não adianta pintar o fruto se a árvore continua doente. Eu não quero só controlar a língua por fora. Quero que tu mudes o meu coração, para que as palavras boas saiam naturalmente.",
       "Hoje vou prestar atenção no que eu falo. Não para me culpar, mas para perceber o que precisa ser tratado por ti. E vou escolher usar a minha boca para edificar alguém, porque as palavras têm força para ferir e também para curar.",
@@ -332,7 +332,7 @@ export default {
     reflexao: [
       "Jesus, os líderes pediam um sinal, como se tudo o que tu tinhas feito não bastasse. E tu falaste de Jonas, que ficou três dias no ventre do peixe. Era um aviso do que estava por vir: tua morte e tua ressurreição.",
       "Às vezes eu também fico pedindo sinais, querendo provas antes de confiar. Mas o maior sinal já foi dado: tu venceste a morte. Eu não preciso de mais um milagre para crer. Preciso olhar para a cruz e para o túmulo vazio.",
-      "E no fim do trecho tu dizes algo lindo. Apontando para os discípulos, disseste: aqui estão minha mãe e meus irmãos. Quem faz a vontade do Pai é da tua família.",
+      "E no fim do trecho tu dizes algo lindo. Apontando para os discípulos, disseste que eles eram a tua família. Quem faz a vontade do Pai é da tua família.",
       "Isso significa que eu tenho um lugar na tua casa. E que as pessoas que te seguem são minha família também, mesmo sem parentesco de sangue. Hoje quero valorizar essa família da fé e fazer a vontade do Pai, que é o que nos une.",
     ],
     frase: "Quem faz a vontade de Deus é da família de Jesus.",
@@ -378,8 +378,8 @@ export default {
     titulo: "O pouco nas mãos de Jesus",
     guardar: "Mateus 14:19",
     reflexao: [
-      "Jesus, os discípulos olharam para a multidão com fome e disseram: manda o povo embora. Tinham só cinco pães e dois peixes. Era pouco demais para tanta gente.",
-      "Tu disseste: tragam aqui para mim. Agradeceste, partiste e entregaste. E todos comeram até ficar satisfeitos, e ainda sobrou. O milagre começou quando o pouco foi colocado nas tuas mãos.",
+      "Jesus, os discípulos olharam para a multidão com fome e sugeriram mandar o povo embora. Tinham só cinco pães e dois peixes. Era pouco demais para tanta gente.",
+      "Tu pediste que trouxessem o pouco que tinham. Agradeceste, partiste e entregaste. E todos comeram até ficar satisfeitos, e ainda sobrou. O milagre começou quando o pouco foi colocado nas tuas mãos.",
       "Eu muitas vezes olho para o que tenho e acho que não dá. Pouco tempo, pouco dinheiro, pouco conhecimento da Bíblia, pouca força. Mas tu não me pedes o que eu não tenho. Tu me pedes para entregar o que eu tenho.",
       "Esse trecho começa com uma notícia triste: a morte de João Batista. Jesus quis ficar sozinho, mas viu a multidão e teve compaixão. Mesmo na dor, ele cuidou dos outros. Hoje eu quero entregar a ti o meu pouco e confiar que tu podes fazer muito com ele. E quando sobrar, que eu lembre de agradecer, como tu fizeste antes de partir o pão.",
     ],
@@ -439,8 +439,8 @@ export default {
     guardar: "Mateus 16:16",
     reflexao: [
       "Jesus, tu perguntaste aos discípulos o que as pessoas diziam sobre ti. Eles deram várias respostas: um profeta, João Batista, Elias. Então tu fizeste a pergunta que importa: e vocês, quem dizem que eu sou?",
-      "Pedro respondeu: tu és o Cristo, o Filho do Deus vivo. Essa resposta mudou tudo. E hoje a mesma pergunta chega para mim. Não basta saber o que os outros dizem, o que o pastor ensina ou o que eu aprendi na infância. Quem tu és para mim?",
-      "Logo depois, tu começaste a falar da cruz, e Pedro não aceitou. Ele queria um Messias sem sofrimento. Eu também, às vezes, quero um Jesus que só resolva problemas, sem me pedir nada. Mas tu disseste que segui-lo é negar a si mesmo e tomar a cruz.",
+      "Pedro reconheceu que tu és o Messias, o Filho de Deus. Essa resposta mudou tudo. E hoje a mesma pergunta chega para mim. Não basta saber o que os outros dizem, o que o pastor ensina ou o que eu aprendi na infância. Quem tu és para mim?",
+      "Logo depois, tu começaste a falar da cruz, e Pedro não aceitou. Ele queria um Messias sem sofrimento. Eu também, às vezes, quero um Jesus que só resolva problemas, sem me pedir nada. Mas tu explicaste que te seguir significa abrir mão de si mesmo e aceitar o custo.",
       "Hoje eu quero responder com o coração: tu és o meu Senhor. E quero entender que isso significa te seguir também nos dias difíceis, quando o caminho não é o que eu escolheria. A vida verdadeira está contigo.",
     ],
     frase: "A pergunta mais importante da minha vida é: quem Jesus é para mim?",
@@ -451,9 +451,9 @@ export default {
     guardar: "Mateus 17:5",
     reflexao: [
       "Pai, no alto do monte, Pedro, Tiago e João viram Jesus de um jeito que nunca tinham visto. O rosto dele brilhou como o sol, e as roupas ficaram brancas como a luz. Moisés e Elias apareceram conversando com ele.",
-      "Pedro ficou tão impressionado que quis montar tendas e ficar ali para sempre. Mas a tua voz falou da nuvem: este é o meu Filho amado, ouçam-no. Não era hora de ficar no monte. Era hora de ouvir Jesus e descer para a vida real.",
+      "Pedro ficou tão impressionado que quis montar tendas e ficar ali para sempre. Mas a tua voz falou da nuvem, apresentando Jesus como o teu Filho amado e mandando que o ouvissem. Não era hora de ficar no monte. Era hora de ouvir Jesus e descer para a vida real.",
       "Eu também tenho momentos especiais contigo: um culto marcante, uma leitura que me tocou, uma oração respondida. Queria que todos os dias fossem assim. Mas a fé também se vive no vale, na rotina, no trabalho de segunda-feira.",
-      "Quando os discípulos caíram com medo, Jesus os tocou e disse: levantem-se, não tenham medo. Hoje eu guardo essa ordem: ouvir Jesus. E levo a lembrança da glória comigo para os dias comuns, sabendo que o mesmo Jesus do monte desce comigo para o vale.",
+      "Quando os discípulos caíram com medo, Jesus os tocou e os mandou levantar sem medo. Hoje eu guardo essa ordem: ouvir Jesus. E levo a lembrança da glória comigo para os dias comuns, sabendo que o mesmo Jesus do monte desce comigo para o vale.",
     ],
     frase: "O mesmo Jesus do monte caminha comigo no vale.",
     desafio: "Lembre de um momento marcante com Deus e conte para alguém hoje.",
@@ -474,7 +474,7 @@ export default {
     titulo: "Como uma criança",
     guardar: "Mateus 18:3",
     reflexao: [
-      "Jesus, os discípulos queriam saber quem seria o maior no teu Reino. Tu chamaste uma criança, colocaste no meio deles e disseste: se não se tornarem como crianças, nem vão entrar.",
+      "Jesus, os discípulos queriam saber quem seria o maior no teu Reino. Tu chamaste uma criança, colocaste no meio deles e ensinaste que só entra no Reino quem tem o coração de uma criança.",
       "Uma criança não tem currículo, não tem poder, não tem nada a provar. Ela depende de quem cuida dela e confia. É com esse coração que eu me aproximo de ti. Não com o orgulho de quem acha que já sabe tudo, mas com a simplicidade de quem precisa.",
       "Tu também falaste sério sobre não fazer ninguém tropeçar. Minhas atitudes influenciam as pessoas ao meu redor, principalmente os mais frágeis. Quero ser alguém que ajuda os outros a chegarem perto de ti, e não alguém que afasta.",
       "E no fim, a parábola da ovelha perdida. O pastor deixa as noventa e nove para buscar uma só. Isso diz muito sobre o teu coração. Se algum dia eu me perder, tu vais me buscar. E se alguém perto de mim estiver perdido, quero ter o mesmo cuidado que tu tens.",
@@ -486,7 +486,7 @@ export default {
     titulo: "Perdoar de novo",
     guardar: "Mateus 18:22",
     reflexao: [
-      "Senhor, Pedro achou que estava sendo generoso ao perguntar se devia perdoar até sete vezes. Jesus respondeu: setenta vezes sete. Não era uma conta para ser feita, era um jeito de dizer: perdoe sempre.",
+      "Senhor, Pedro achou que estava sendo generoso ao perguntar se devia perdoar até sete vezes. Jesus respondeu com um número tão grande que ninguém conseguiria contar. Era um jeito de dizer: perdoe sempre.",
       "Depois veio a história do servo que devia uma fortuna impagável. O rei perdoou tudo. Mas esse mesmo servo saiu e cobrou com violência um colega que lhe devia pouco. Quando li isso, percebi que às vezes eu sou esse servo.",
       "Tu me perdoaste tanto. Erros que eu nem lembro mais, pecados que só tu conheces. E mesmo assim eu guardo mágoa por coisas pequenas, cobro dívidas emocionais, fico esperando o outro pedir desculpas do jeito certo.",
       "Perdoar não é fingir que não doeu, nem voltar a confiar de olhos fechados. É soltar a dívida e entregar a justiça para ti. Hoje eu quero lembrar do quanto fui perdoado, e a partir disso, escolher perdoar alguém. Pode ser que eu precise fazer essa escolha várias vezes. Tudo bem. Tu me ajudas em cada uma.",
@@ -500,7 +500,7 @@ export default {
     reflexao: [
       "Pai, os fariseus perguntaram sobre o divórcio para testar Jesus. Ele voltou para o começo de tudo, para a criação, e lembrou que tu pensaste o casamento como uma união de vida inteira, onde os dois se tornam um só.",
       "Isso me faz valorizar as relações que tu me deste. Casamento, família, vínculos que exigem cuidado, paciência e perdão todos os dias. Não são contratos descartáveis. São presentes que precisam ser regados.",
-      "Logo depois, levaram crianças para Jesus abençoar, e os discípulos tentaram impedir. Achavam que Jesus tinha coisas mais importantes para fazer. Ele disse: deixem as crianças virem a mim. Ninguém é pequeno demais para ti.",
+      "Logo depois, levaram crianças para Jesus abençoar, e os discípulos tentaram impedir. Achavam que Jesus tinha coisas mais importantes para fazer. Ele mandou deixar as crianças chegarem perto. Ninguém é pequeno demais para ti.",
       "Hoje eu quero cuidar melhor das pessoas da minha casa. Uma palavra mais gentil, um tempo de atenção de verdade, sem celular, um pedido de desculpas que eu estava adiando. E quero lembrar que as crianças ao meu redor também precisam ver Jesus em mim.",
     ],
     frase: "As pessoas da minha casa merecem o meu melhor, e não o meu resto.",
@@ -523,7 +523,7 @@ export default {
     guardar: "Mateus 20:15",
     reflexao: [
       "Senhor, essa parábola me incomoda e me consola. Um patrão contrata trabalhadores em horários diferentes. Uns trabalham o dia inteiro, outros só a última hora. No fim, todos recebem o mesmo pagamento.",
-      "Os que chegaram cedo reclamaram. Eu, no lugar deles, provavelmente também reclamaria. Mas o patrão perguntou: você está com inveja porque eu sou bom? Ninguém foi prejudicado. Alguns só receberam mais do que mereciam.",
+      "Os que chegaram cedo reclamaram. Eu, no lugar deles, provavelmente também reclamaria. Mas o patrão lembrou que tinha sido justo com eles e que era livre para ser generoso com os outros. Ninguém foi prejudicado. Alguns só receberam mais do que mereciam.",
       "Isso é a tua graça. Eu não ganho o teu amor por tempo de serviço. Não sou mais amado por estar lendo a Bíblia todos os dias, nem menos amado nos dias em que falho. Tu és generoso com todos, e isso inclui a mim.",
       "Hoje eu quero parar de comparar a minha vida com a dos outros, achando que mereço mais. E quero me alegrar quando tu abençoas alguém, mesmo que pareça que essa pessoa chegou depois. Obrigado porque a tua bondade não segue a minha contabilidade.",
     ],
@@ -535,7 +535,7 @@ export default {
     guardar: "Mateus 20:28",
     reflexao: [
       "Jesus, tu tinhas acabado de falar sobre a tua morte, e a mãe de Tiago e João veio pedir os melhores lugares para os filhos. Os outros discípulos ficaram indignados. Todos queriam ser grandes.",
-      "Tu explicaste que, no mundo, os poderosos mandam nos outros. Mas entre os teus seguidores deve ser diferente: quem quiser ser grande deve servir. E deste o exemplo maior: o Filho do Homem não veio para ser servido, mas para servir e dar a vida.",
+      "Tu explicaste que, no mundo, os poderosos mandam nos outros. Mas entre os teus seguidores deve ser diferente: quem quiser ser grande deve servir. E deste o exemplo maior: tu vieste para servir e entregar a tua vida, e não para ser servido.",
       "Isso mexe com a forma como eu trabalho e como eu lidero. Atendo clientes, resolvo problemas, ensino pessoas. Posso fazer isso buscando reconhecimento ou buscando servir de verdade. A diferença está no coração.",
       "Logo depois, dois cegos gritam por ti na beira da estrada. A multidão manda que fiquem quietos, mas tu paras, perguntas o que eles querem e os curas. Mesmo indo para a cruz, tu tiveste tempo para servir. Hoje eu quero parar por alguém, como tu paraste.",
     ],
@@ -572,7 +572,7 @@ export default {
     reflexao: [
       "Senhor Jesus, a parábola dos lavradores é triste. O dono da vinha cuidou de tudo, arrendou a terra e confiou nos lavradores. Quando mandou buscar a sua parte, eles maltrataram os servos. No fim, mataram até o filho do dono.",
       "Os líderes entenderam que a história falava deles. Era uma figura de como o povo tinha rejeitado os profetas e agora rejeitaria o próprio Filho de Deus. Mesmo sabendo o que ia acontecer, tu continuaste vindo.",
-      "Então tu citaste uma frase dos Salmos: a pedra que os construtores rejeitaram tornou-se a pedra principal. Aquilo que as pessoas desprezam, Deus coloca como fundamento. A tua rejeição na cruz virou a base da nossa salvação.",
+      "Então tu lembraste os Salmos, que falam de uma pedra rejeitada pelos construtores que acabou virando a pedra principal. Aquilo que as pessoas desprezam, Deus coloca como fundamento. A tua rejeição na cruz virou a base da nossa salvação.",
       "Isso me lembra que a vida que tu me deste não é minha para fazer o que quiser. Sou como um lavrador cuidando da tua vinha. Tudo o que tenho, talentos, tempo, recursos, foi confiado por ti. Hoje eu quero devolver a ti os frutos, com gratidão, e colocar Jesus como a pedra principal da minha vida.",
     ],
     frase: "O que o mundo rejeita, Deus pode transformar em fundamento.",
@@ -584,7 +584,7 @@ export default {
     reflexao: [
       "Pai, tu comparaste o teu Reino a uma festa de casamento. O rei preparou tudo e mandou chamar os convidados, mas eles não quiseram ir. Um foi para o campo, outro para os negócios. Estavam ocupados demais.",
       "Isso me pega. Muitas vezes eu também estou ocupado demais para o teu convite. Trabalho, compromissos, cansaço. Não é que eu não queira, é que sempre aparece algo mais urgente. Mas tu continuas chamando, e a tua mesa continua posta.",
-      "Logo depois, os fariseus tentam pegar Jesus numa armadilha sobre impostos. Ele pede uma moeda e pergunta de quem é a imagem. De César, responderam. Então deem a César o que é de César, e a Deus o que é de Deus.",
+      "Logo depois, os fariseus tentam pegar Jesus numa armadilha sobre impostos. Ele pede uma moeda e pergunta de quem é a imagem. Era a de César. Então tu ensinaste a dar ao governo o que é do governo, e a Deus o que pertence a Deus.",
       "A moeda tinha a imagem de César, e eu fui criado à tua imagem. Isso quer dizer que eu pertenço a ti. Posso cumprir as minhas obrigações no mundo, pagar as contas, trabalhar honestamente, mas o meu coração é teu. Hoje eu quero aceitar o teu convite e te entregar o que é teu.",
     ],
     frase: "Eu carrego a imagem de Deus. Por isso, pertenço a ele.",
@@ -594,7 +594,7 @@ export default {
     titulo: "Amar com tudo",
     guardar: "Mateus 22:37",
     reflexao: [
-      "Senhor, os líderes religiosos sabiam centenas de mandamentos e regras. Um deles perguntou a Jesus qual era o maior. E tu resumiste tudo em duas frases: ame a Deus com todo o coração, com toda a alma e com todo o entendimento. E ame o próximo como a si mesmo.",
+      "Senhor, os líderes religiosos sabiam centenas de mandamentos e regras. Um deles perguntou a Jesus qual era o maior. E tu resumiste tudo em duas partes: amar a Deus com tudo o que somos e amar o próximo como amamos a nós mesmos.",
       "Parece simples, mas é o trabalho de uma vida inteira. Amar com todo o coração é não te dar só uma parte do domingo. É te colocar no centro das minhas escolhas, dos meus planos e dos meus pensamentos.",
       "E o segundo mandamento vem junto, não separado. Não dá para dizer que amo a ti e tratar mal as pessoas. O amor por ti aparece no jeito como eu trato a minha família, os meus clientes, quem me atende na padaria.",
       "Antes disso, Jesus responde aos saduceus sobre a ressurreição, mostrando que tu és Deus de vivos e não de mortos. Há esperança além desta vida. Hoje eu quero amar a ti com tudo o que eu sou, e transformar esse amor em atitudes concretas com quem estiver perto de mim.",
@@ -608,7 +608,7 @@ export default {
     reflexao: [
       "Jesus, neste trecho tu falas com muita firmeza contra os líderes religiosos. Eles ensinavam coisas certas, mas não praticavam. Colocavam pesos nas costas dos outros e não mexiam um dedo para ajudar. Gostavam de ser cumprimentados, de ter os melhores lugares e de ser chamados de mestres.",
       "Confesso que essa crítica também serve para mim. Às vezes eu gosto de parecer certinho, de ser reconhecido, de que vejam o que eu faço. É fácil cair na armadilha de viver a fé como vitrine.",
-      "Tu deixas claro: o maior entre vocês será aquele que serve. Quem se exalta será humilhado, e quem se humilha será exaltado. No teu Reino, a escada funciona ao contrário.",
+      "Tu deixas claro que o maior é quem serve, e que quem se coloca no alto acaba sendo rebaixado, enquanto quem se abaixa é levantado por ti. No teu Reino, a escada funciona ao contrário.",
       "Hoje eu quero examinar o meu coração. Estou fazendo as coisas para ti ou para ser visto? Quero ser coerente: viver o que eu digo, ajudar a carregar os pesos dos outros e deixar que o reconhecimento venha de ti, no tempo certo. Livra-me de uma fé de aparência.",
     ],
     frase: "No Reino de Deus, quem se abaixa para servir é quem sobe.",
@@ -620,7 +620,7 @@ export default {
     reflexao: [
       "Senhor, Jesus continua alertando os líderes. Eles davam o dízimo até das ervas da horta, mas deixavam de lado o mais importante: a justiça, a misericórdia e a fidelidade. Limpavam o copo por fora e deixavam o lado de dentro sujo.",
       "Eu quero ter cuidado com isso. É possível cuidar dos detalhes da religião e esquecer o coração dela. Tu te importas com as pequenas coisas, mas não quer que elas tomem o lugar do amor e da justiça.",
-      "E no fim do capítulo vem uma das frases mais ternas de Jesus. Olhando para Jerusalém, ele lamenta: quantas vezes eu quis reunir vocês, como a galinha junta os pintinhos debaixo das asas, e vocês não quiseram.",
+      "E no fim do capítulo vem uma das frases mais ternas de Jesus. Olhando para Jerusalém, ele lamenta que muitas vezes quis proteger o povo, como a galinha protege os pintinhos debaixo das asas, mas eles não quiseram.",
       "Depois de tanta firmeza, aparece a dor de um amor rejeitado. Tu não falas duro porque não te importas, mas justamente porque te importas muito. Hoje eu não quero recusar esse abrigo. Quero me deixar ser reunido por ti, protegido debaixo das tuas asas, mesmo quando eu estiver tentado a seguir sozinho.",
     ],
     frase: "Deus quer me abrigar, como a galinha abriga os pintinhos.",
@@ -631,7 +631,7 @@ export default {
     guardar: "Mateus 24:13",
     reflexao: [
       "Pai, os discípulos admiravam a beleza do templo, e Jesus disse que ele seria destruído. Assustados, perguntaram quando isso aconteceria e qual seria o sinal da sua volta. Jesus falou de guerras, fome, terremotos e perseguições.",
-      "Quando eu leio isso, a tentação é ficar com medo ou tentar adivinhar datas. Mas Jesus não deu essas respostas para nos assustar. Ele disse: cuidado para que ninguém engane vocês. E: não fiquem alarmados.",
+      "Quando eu leio isso, a tentação é ficar com medo ou tentar adivinhar datas. Mas Jesus não deu essas respostas para nos assustar. Ele pediu cuidado para que ninguém nos enganasse, e que não vivêssemos assustados.",
       "Ele também avisou que, com o aumento da maldade, o amor de muitos esfriaria. Isso me faz pensar. O maior perigo não é só o que acontece no mundo lá fora, mas o meu coração esfriar aos poucos por causa do que vejo.",
       "A promessa é para quem permanecer firme até o fim. Não é uma corrida de velocidade, é uma caminhada longa. Hoje eu quero manter o meu coração aquecido no amor, sem me deixar levar pelo medo nem por falsos profetas. E confiar que a história está nas tuas mãos, não nas manchetes.",
     ],
@@ -642,7 +642,7 @@ export default {
     titulo: "Pronto todos os dias",
     guardar: "Mateus 24:44",
     reflexao: [
-      "Jesus, tu disseste que a tua volta será como um relâmpago, visível para todos. E que ninguém sabe o dia nem a hora, nem os anjos. Só o Pai sabe.",
+      "Jesus, tu disseste que a tua volta será como um relâmpago, visível para todos. E disseste que ninguém sabe quando isso vai acontecer. Só o Pai sabe.",
       "Tu comparaste isso aos dias de Noé. As pessoas comiam, bebiam, casavam, viviam a rotina normalmente, sem perceber o que estava chegando. O problema não era a rotina, era viver como se tu não existisses.",
       "Então contaste a história de dois servos. Um cuidou bem da casa enquanto o patrão estava fora. O outro pensou: meu patrão vai demorar, e começou a fazer o que queria. A diferença entre eles foi a fidelidade enquanto esperavam.",
       "Estar preparado não é viver com medo, olhando o céu o tempo todo. É ser fiel hoje no que tu me confiaste: na família, no trabalho, no cuidado com as pessoas. Se eu soubesse que tu voltarias amanhã, o que eu faria diferente hoje? Quero viver de um jeito que eu fique feliz em te receber a qualquer momento.",
@@ -667,7 +667,7 @@ export default {
     guardar: "Mateus 25:21",
     reflexao: [
       "Pai, o homem da parábola confiou seus bens aos servos antes de viajar. Um recebeu cinco talentos, outro dois e outro um, cada um conforme a sua capacidade. Os dois primeiros trabalharam e dobraram o que tinham. O terceiro, com medo, enterrou o seu.",
-      "Quando o patrão voltou, elogiou os que foram fiéis: muito bem, servo bom e fiel. O elogio foi igual para quem tinha cinco e para quem tinha dois. O que importava não era a quantidade, era a fidelidade.",
+      "Quando o patrão voltou, elogiou a fidelidade dos dois primeiros. O elogio foi igual para quem tinha cinco e para quem tinha dois. O que importava não era a quantidade, era a fidelidade.",
       "O terceiro servo não perdeu o dinheiro. Ele só não fez nada com ele, porque tinha medo. E isso me alerta. Às vezes eu deixo de usar o que tu me deste por medo de errar, de ser criticado, de não ser bom o suficiente.",
       "Tu me deste dons, experiência, conhecimento e oportunidades. Na minha profissão, ajudo pessoas a organizarem seus negócios. Isso também é um talento que posso usar para o bem. Hoje eu quero colocar o que recebi para trabalhar, sem enterrar nada por medo.",
     ],
@@ -678,8 +678,8 @@ export default {
     titulo: "Jesus no rosto de quem precisa",
     guardar: "Mateus 25:40",
     reflexao: [
-      "Senhor Jesus, tu descreves o momento em que todas as nações estarão diante de ti. E a conversa surpreende os dois lados. Tu dizes: tive fome e vocês me deram de comer, estive doente e vocês cuidaram de mim, estive preso e vocês me visitaram.",
-      "Eles perguntam: quando foi que fizemos isso? E tu respondes que tudo o que fizeram a um dos menores, foi a ti que fizeram. Tu te identificas com quem passa necessidade.",
+      "Senhor Jesus, tu descreves o momento em que todas as nações estarão diante de ti. E a conversa surpreende os dois lados. Tu dizes que, quando alguém deu comida a quem tinha fome, cuidou de um doente ou visitou um preso, estava fazendo isso a ti.",
+      "Eles não se lembram de ter feito isso a ti. E tu explicas que o cuidado com os mais pequenos chegou até ti. Tu te identificas com quem passa necessidade.",
       "Isso muda a forma como eu olho para as pessoas. O morador de rua, o idoso sozinho, o doente no hospital, o cliente que está passando aperto. Em cada um deles, tu estás me olhando.",
       "Não é que a gente seja salvo por boas obras. É que quem foi alcançado pelo teu amor começa a enxergar os outros com os teus olhos. Hoje eu quero abrir os olhos para quem precisa ao meu redor e servir como se estivesse servindo a ti, porque estou.",
     ],
@@ -702,7 +702,7 @@ export default {
     titulo: "Pão partido por mim",
     guardar: "Mateus 26:28",
     reflexao: [
-      "Senhor Jesus, na última ceia tu estavas com os teus amigos mais próximos. Sabias que um deles ia te trair, que Pedro ia te negar e que todos iam fugir. Mesmo assim, partiste o pão e disseste: isto é o meu corpo. Tomaste o cálice e disseste: este é o meu sangue, derramado para o perdão dos pecados.",
+      "Senhor Jesus, na última ceia tu estavas com os teus amigos mais próximos. Sabias que um deles ia te trair, que Pedro ia te negar e que todos iam fugir. Mesmo assim, partiste o pão e ofereceste o cálice, explicando que eram o teu corpo e o teu sangue, entregues para o perdão dos pecados.",
       "Tu não esperaste que eles fossem fiéis para te entregar por eles. Tu te entregaste sabendo de todas as falhas. Isso diz muito sobre o teu amor. Ele não depende de eu acertar sempre.",
       "Pedro jurou que jamais te abandonaria, mesmo que todos abandonassem. Era sincero, mas não conhecia a própria fraqueza. Eu também faço promessas assim, cheias de boa vontade, e depois falho.",
       "Hoje, quando eu participar da ceia na igreja ou simplesmente lembrar dela, quero fazer isso com gratidão profunda. O pão e o cálice me lembram que o meu perdão custou caro e que foi dado de graça. Obrigado por te entregares por mim, mesmo conhecendo quem eu sou.",
@@ -711,22 +711,22 @@ export default {
     desafio: "Antes de comer hoje, pare um momento e agradeça a Jesus pelo seu sacrifício.",
   },
   "mt-60": {
-    titulo: "Seja feita a tua vontade",
+    titulo: "Do teu jeito, Pai",
     guardar: "Mateus 26:39",
     reflexao: [
-      "Jesus, no jardim do Getsêmani tu estavas profundamente angustiado. Disseste aos discípulos que a tua alma estava triste até a morte. Caíste com o rosto no chão e oraste: Pai, se for possível, afasta de mim este cálice. Mas que não seja como eu quero, e sim como tu queres.",
+      "Jesus, no jardim do Getsêmani tu estavas profundamente angustiado. Contaste aos discípulos que a tua tristeza era quase insuportável. Caíste com o rosto no chão e pediste ao Pai que, se fosse possível, te livrasse daquele sofrimento. Mas entregaste tudo à vontade dele, e não à tua.",
       "Isso me ensina tanto sobre oração. Tu não escondeste o que sentias. Foste totalmente honesto com o Pai. E, ao mesmo tempo, entregaste tudo à vontade dele. As duas coisas cabem na mesma oração.",
-      "Os discípulos dormiram enquanto tu oravas. Tu os acordaste e disseste: vigiem e orem, para não caírem em tentação. O espírito está pronto, mas a carne é fraca. Tu entendes a nossa fraqueza.",
-      "Depois chegou Judas com os soldados, e tu foste preso sem resistir. Hoje eu quero aprender a orar como tu oraste. Contar a ti com sinceridade o que eu sinto e o que eu queria, e terminar dizendo: seja feita a tua vontade. Mesmo quando dói, a tua vontade é o lugar mais seguro.",
+      "Os discípulos dormiram enquanto tu oravas. Tu os acordaste e pediste que vigiassem e orassem, porque a vontade pode ser boa e mesmo assim a força falhar. Tu entendes a nossa fraqueza.",
+      "Depois chegou Judas com os soldados, e tu foste preso sem resistir. Hoje eu quero aprender a orar como tu oraste. Contar a ti com sinceridade o que eu sinto e o que eu queria, e terminar entregando a decisão a ti: que seja do teu jeito, Pai. Mesmo quando dói, a tua vontade é o lugar mais seguro.",
     ],
     frase: "Posso ser sincero com Deus e, ainda assim, entregar tudo à vontade dele.",
-    desafio: "Ore hoje sobre algo difícil terminando com: seja feita a tua vontade.",
+    desafio: "Ore hoje sobre algo difícil terminando com: que seja do teu jeito, Pai.",
   },
   "mt-61": {
     titulo: "Quando eu falho como Pedro",
     guardar: "Mateus 26:75",
     reflexao: [
-      "Senhor, enquanto Jesus era julgado injustamente pelo conselho, com testemunhas falsas e acusações sem sentido, Pedro estava do lado de fora, no pátio. Uma criada disse que ele estava com Jesus, e ele negou. Depois outra, e ele negou de novo. Na terceira vez, chegou a jurar que não conhecia aquele homem.",
+      "Senhor, enquanto Jesus era julgado injustamente pelo conselho, com testemunhas falsas e acusações sem sentido, Pedro estava do lado de fora, no pátio. Uma criada disse que ele estava com Jesus, e ele negou. Depois outra, e ele negou de novo. Na terceira vez, chegou a jurar que nem te conhecia.",
       "Então o galo cantou, e Pedro lembrou do que Jesus tinha dito. Saiu e chorou amargamente. Aquele que tinha prometido nunca abandonar acabou fazendo exatamente o que jurou que não faria.",
       "Eu me vejo em Pedro. Também já neguei a ti, talvez não com palavras, mas com atitudes, com silêncio quando deveria falar, com escolhas que contradizem o que eu digo acreditar. E também já chorei pelas minhas falhas.",
       "A boa notícia é que a história de Pedro não terminou ali. Mais à frente, Jesus ressuscitado o restaurou, e ele se tornou uma coluna da igreja. As lágrimas de arrependimento foram o começo de um recomeço. Hoje eu quero trazer a ti as minhas falhas, sabendo que contigo elas não são o fim da história.",
@@ -751,21 +751,21 @@ export default {
     guardar: "Mateus 27:42",
     reflexao: [
       "Senhor Jesus, os soldados zombaram de ti, colocaram uma coroa de espinhos na tua cabeça, cuspiram e te bateram. Depois te levaram ao Gólgota e te pregaram na cruz entre dois criminosos.",
-      "As pessoas que passavam te insultavam. Os líderes diziam: salvou os outros, mas não pode salvar a si mesmo. Desça da cruz, e nós creremos. Eles achavam que estavam mostrando a tua fraqueza.",
+      "As pessoas que passavam te insultavam. Os líderes zombavam: Jesus tinha ajudado tanta gente e agora parecia sem poder nenhum. E o desafiavam a descer da cruz. Eles achavam que estavam mostrando a tua fraqueza.",
       "Mas a verdade era o contrário. Tu podias descer da cruz. O que te manteve ali não foram os pregos, foi o amor. Se tu tivesses salvado a ti mesmo, não poderias salvar a mim. Tu escolheste ficar.",
       "Hoje eu leio essa cena devagar, sem pressa. Não quero me acostumar com a cruz, como se fosse só uma história conhecida. Ela é o lugar onde o teu amor por mim ficou mais visível. Obrigado por teres suportado a vergonha e a dor, e por teres permanecido ali até o fim, por mim.",
     ],
-    frase: "Não foram os pregos que prenderam Jesus na cruz. Foi o amor.",
+    frase: "Jesus podia descer da cruz, mas escolheu ficar por amor a mim.",
     desafio: "Passe alguns minutos hoje em silêncio, apenas agradecendo pela cruz.",
   },
   "mt-64": {
     titulo: "O caminho aberto",
     guardar: "Mateus 27:51",
     reflexao: [
-      "Pai, ao meio-dia a terra ficou escura por três horas. Jesus clamou em alta voz, perguntando por que tinha sido abandonado, e depois entregou o espírito. Naquele momento, o véu do templo se rasgou de alto a baixo.",
+      "Pai, ao meio-dia a terra ficou escura por três horas. Jesus clamou ao Pai em alta voz e depois entregou o espírito. Naquele momento, o véu do templo se rasgou de alto a baixo.",
       "Aquele véu separava o lugar mais sagrado do templo. Só o sumo sacerdote podia entrar ali, uma vez por ano. Era um sinal de que o caminho até ti estava fechado por causa do pecado. Quando Jesus morreu, tu mesmo rasgaste o véu, de cima para baixo.",
       "Isso quer dizer que, por causa de Jesus, eu posso me aproximar de ti. Não preciso de intermediários nem de rituais para merecer a tua presença. O caminho está aberto.",
-      "Até o oficial romano que estava ali reconheceu: este homem era o Filho de Deus. E José de Arimateia, com coragem, pediu o corpo e o sepultou. O túmulo foi selado e vigiado, mas a história ainda não tinha terminado. Hoje eu quero entrar na tua presença com confiança, porque o caminho foi aberto por um preço muito alto.",
+      "Até o oficial romano que estava ali reconheceu que Jesus era o Filho de Deus. E José de Arimateia, com coragem, pediu o corpo e o sepultou. O túmulo foi selado e vigiado, mas a história ainda não tinha terminado. Hoje eu quero entrar na tua presença com confiança, porque o caminho foi aberto por um preço muito alto.",
     ],
     frase: "Por causa de Jesus, o caminho até Deus está aberto para mim.",
     desafio: "Ore hoje com confiança, sabendo que você tem acesso livre a Deus.",
@@ -774,10 +774,10 @@ export default {
     titulo: "Ele está vivo e está comigo",
     guardar: "Mateus 28:20",
     reflexao: [
-      "Jesus, no domingo de manhã as mulheres foram ao túmulo e encontraram a pedra removida. Um anjo disse: não tenham medo. Ele não está aqui, ressuscitou, como tinha dito. Elas saíram com medo e com muita alegria ao mesmo tempo, e no caminho tu apareceste para elas.",
+      "Jesus, no domingo de manhã as mulheres foram ao túmulo e encontraram a pedra removida. Um anjo acalmou o medo delas e anunciou que Jesus tinha ressuscitado, como ele mesmo tinha prometido. Elas saíram com medo e com muita alegria ao mesmo tempo, e no caminho tu apareceste para elas.",
       "A ressurreição muda tudo. Significa que a cruz não foi o fim, que o pecado e a morte foram vencidos e que as tuas promessas são verdadeiras. Tudo o que eu li em Mateus ganha sentido aqui.",
-      "Depois tu encontraste os discípulos na Galileia. Alguns ainda duvidavam, e mesmo assim tu os enviaste: vão e façam discípulos de todas as nações. Tu não esperaste que eles fossem perfeitos para confiar a missão a eles.",
-      "E terminaste com uma promessa: eu estou com vocês todos os dias, até o fim dos tempos. Este livro começou com Emanuel, Deus conosco, e termina contigo prometendo estar comigo todos os dias. Que alegria chegar até aqui. Hoje eu quero viver como quem sabe que tu estás vivo e caminhando ao meu lado.",
+      "Depois tu encontraste os discípulos na Galileia. Alguns ainda duvidavam, e mesmo assim tu os enviaste para fazer discípulos em todas as nações. Tu não esperaste que eles fossem perfeitos para confiar a missão a eles.",
+      "E terminaste com uma promessa: estar com eles todos os dias, até o fim. Este livro começou com Emanuel, Deus conosco, e termina contigo prometendo estar comigo todos os dias. Que alegria chegar até aqui. Hoje eu quero viver como quem sabe que tu estás vivo e caminhando ao meu lado.",
     ],
     frase: "Jesus está vivo e prometeu estar comigo todos os dias.",
     desafio: "Conte para alguém hoje uma coisa que você aprendeu lendo Mateus.",

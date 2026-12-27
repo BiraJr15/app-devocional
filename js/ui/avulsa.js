@@ -26,14 +26,14 @@ export function render(raiz, { id, voltar = "outras" } = {}) {
     // Só sai da tela (e limpa o formulário) depois que o aparelho confirmou o salvamento.
     if (!tentarSalvar(estado)) return mostrarErro(erro, "Não foi possível salvar neste aparelho. Seu texto continua aqui. Tente de novo.");
     avisar(existente ? "Leitura avulsa atualizada." : "Leitura registrada.");
-    irPara("outras");
+    irPara(voltar === "inicio" ? "outras" : voltar);
   };
 
   const apagar = () => {
     if (!confirm(`Apagar o registro "${existente.oque}"? Isso não pode ser desfeito.`)) return;
     if (!tentarSalvar(apagarAvulsa(getEstado(), existente.id))) return mostrarErro(erro, "Não foi possível apagar agora. Tente de novo.");
     avisar("Registro apagado.");
-    irPara("outras");
+    irPara(voltar === "inicio" ? "outras" : voltar);
   };
 
   raiz.append(

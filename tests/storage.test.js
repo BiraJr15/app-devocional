@@ -122,8 +122,30 @@ test("backup com avulsas e desafios ida e volta", () => {
   assert.deepEqual(importarEstado(exportarEstado(e)), e);
 });
 
-test("backup com avulsas em formato errado é recusado", () => {
-  for (const extra of ['"avulsas":{}', '"avulsas":[{"oque":"x"}]', '"desafios":[]']) {
-    assert.throws(() => importarEstado(`{"versao":1,"concluidas":{},${extra}}`), { message: "Arquivo de backup inválido" });
+// Um campo novo (v2) com defeito nunca pode derrubar o progresso antigo:
+// o registro ruim é descartado e todo o resto é mantido.
+test("campo novo com defeito não apaga o progresso ao abrir o app", () => {
+  for (const extra of [{ avulsas: {} }, { avulsas: [{ oque: "x" }, { id: "av-1", oque: "Efésios", data: "2026-12-20" }] }, { desafios: null }, { desafios: [] }]) {
+    const st = storeFalso();
+    st.setItem("devocional:v1", JSON.stringify({ ...ESTADO_ATUAL, ...extra }));
+    const { estado, recuperado } = carregarComAviso(st);
+    assert.equal(recuperado, false);
+    assert.deepEqual(estado.concluidas, ESTADO_ATUAL.concluidas);
+    assert.deepEqual(estado.revisoes, ESTADO_ATUAL.revisoes);
+    assert.ok(Array.isArray(estado.avulsas) && estado.avulsas.every((a) => a.id && a.data));
+    assert.ok(estado.desafios && typeof estado.desafios === "object" && !Array.isArray(estado.desafios));
+  }
+});
+
+test("backup com avulsa com defeito importa o resto e descarta só ela", () => {
+  const e = importarEstado(JSON.stringify({ ...ESTADO_ATUAL, avulsas: [{ oque: "sem id" }, { id: "av-1", oque: "Efésios", data: "2026-12-20" }], desafios: [] }));
+  assert.deepEqual(e.concluidas, ESTADO_ATUAL.concluidas);
+  assert.deepEqual(e.avulsas.map((a) => a.id), ["av-1"]);
+  assert.deepEqual(e.desafios, {});
+});
+
+test("backup sem a parte principal continua recusado", () => {
+  for (const t of ['{"versao":1}', '{"versao":2,"concluidas":{}}', '{"versao":1,"concluidas":[]}']) {
+    assert.throws(() => importarEstado(t), { message: "Arquivo de backup inválido" });
   }
 });

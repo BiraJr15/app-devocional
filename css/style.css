@@ -266,7 +266,7 @@ textarea::placeholder, input::placeholder { color: #9AA3AF; }
 .marcar input { width: 1.4rem; height: 1.4rem; margin-top: .15rem; accent-color: var(--laranja); flex: none; }
 
 /* Bolinhas da semana viram botões */
-button.dia { background: none; border: 0; padding: 0; min-height: auto; color: inherit; font: inherit; font-size: .75rem; border-radius: 10px; }
+button.dia { background: none; border: 0; padding: 0; min-height: auto; font: inherit; font-size: .75rem; color: var(--suave); border-radius: 10px; }
 button.dia.selecionado .bolinha { outline: 3px solid var(--laranja-claro); outline-offset: 2px; }
 .chama { font-size: 1.15rem; font-weight: 700; margin-right: .4rem; color: var(--laranja); }
 .sequencia { display: flex; align-items: baseline; flex-wrap: wrap; }
@@ -338,4 +338,13 @@ button.dia.selecionado .bolinha { outline: 3px solid var(--laranja-claro); outli
   #app.tela-inicio .atalhos button { min-height: 2.5rem; font-size: .85rem; }
   #app.tela-inicio .feita-hoje { padding: .2rem .8rem; font-size: .8rem; }
   #app.tela-inicio .feita-hoje .link { padding: .15rem 0; }
+}
+
+/* Detalhe do dia: aparece por cima, logo abaixo das bolinhas, sem empurrar a tela */
+.semana-area { position: relative; }
+.detalhe-dia {
+  position: absolute; left: 0; right: 0; top: calc(100% + .35rem); z-index: 5;
+  margin-top: 0; background: var(--superficie-2); border: 1px solid var(--laranja);
+  box-shadow: 0 12px 28px rgba(20, 24, 30, .45);
+  max-height: 11rem; overflow-y: auto;
 }

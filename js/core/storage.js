@@ -19,11 +19,18 @@ function avulsaValida(a) {
     && /^\d{4}-\d{2}-\d{2}$/.test(a.data ?? "");
 }
 
+// Só a parte principal (v1) decide se os dados são válidos.
 function valido(e) {
-  if (!(ehObjeto(e) && e.versao === 1 && ehObjeto(e.concluidas))) return false;
-  if (e.avulsas !== undefined && !(Array.isArray(e.avulsas) && e.avulsas.every(avulsaValida))) return false;
-  if (e.desafios !== undefined && !ehObjeto(e.desafios)) return false;
-  return true;
+  return ehObjeto(e) && e.versao === 1 && ehObjeto(e.concluidas);
+}
+
+// Campos novos (v2) com defeito nunca derrubam o resto: avulsa ruim é descartada
+// e "desafios" ruim vira vazio. O progresso antigo fica intacto.
+function normalizar(e) {
+  const base = { ...estadoInicial(), ...e };
+  base.avulsas = Array.isArray(e.avulsas) ? e.avulsas.filter(avulsaValida) : [];
+  base.desafios = ehObjeto(e.desafios) ? e.desafios : {};
+  return base;
 }
 
 // Lê o localStorage dentro do try: em alguns navegadores, só acessar já dá erro.
@@ -39,7 +46,7 @@ export function carregarComAviso(store) {
     texto = s.getItem(CHAVE);
     if (!texto) return { estado: estadoInicial(), recuperado: false };
     const e = JSON.parse(texto);
-    if (valido(e)) return { estado: { ...estadoInicial(), ...e }, recuperado: false };
+    if (valido(e)) return { estado: normalizar(e), recuperado: false };
   } catch {
     if (texto === null) return { estado: estadoInicial(), recuperado: false };
   }
@@ -75,5 +82,5 @@ export function importarEstado(texto) {
     throw new Error("Arquivo de backup inválido");
   }
   if (!valido(e)) throw new Error("Arquivo de backup inválido");
-  return { ...estadoInicial(), ...e };
+  return normalizar(e);
 }
