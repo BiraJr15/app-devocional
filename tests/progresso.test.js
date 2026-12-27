@@ -146,3 +146,42 @@ test("mensagens da sequência só encorajam, nunca culpam", () => {
   assert.equal(mensagemSequencia(1, false), "1 dia seguido. Faça a leitura de hoje para continuar.");
   assert.equal(mensagemSequencia(4, false), "4 dias seguidos. Faça a leitura de hoje para continuar.");
 });
+
+import { oQueFoiLidoNoDia, leuNoDia, dataDoDiaDaSemana } from "../js/core/progresso.js";
+
+const comAvulsa = (e, data, oque = "Efésios 1-6") =>
+  ({ ...e, avulsas: [...(e.avulsas ?? []), { id: `av-${data}`, oque, data, motivo: "", anotacao: "", versiculo: "", criadoEm: data }] });
+
+test("avulsa conta para a semana", () => {
+  const e = comAvulsa(com(["fa-01", 22]), "2026-11-24");
+  assert.deepEqual(diasDaSemana(e, dia(25)), [true, false, true, false, false, false, false]);
+});
+
+test("avulsa conta para a sequência e não avança o plano", () => {
+  const e = comAvulsa(com(["fa-01", 22], ["fa-02", 23]), "2026-11-24");
+  assert.equal(sequenciaDeDias(e, dia(24, 20)), 3);
+  assert.equal(proximaLeitura(livro, e).id, "fa-03");
+  assert.deepEqual(progressoLivro(livro, e), { feitas: 2, total: 4 });
+});
+
+test("leuNoDia considera plano e avulsa", () => {
+  const e = comAvulsa(com(["fa-01", 22]), "2026-11-24");
+  assert.equal(leuNoDia(e, "2026-11-22"), true);
+  assert.equal(leuNoDia(e, "2026-11-24"), true);
+  assert.equal(leuNoDia(e, "2026-11-23"), false);
+});
+
+test("oQueFoiLidoNoDia lista plano e avulsa daquele dia", () => {
+  const livroRef = { ...livro, leituras: livro.leituras.map((l, i) => ({ ...l, ref: `Falso ${i + 1}`, titulo: `T${i + 1}` })) };
+  const e = comAvulsa(com(["fa-01", 24]), "2026-11-24", "Salmo 23");
+  assert.deepEqual(oQueFoiLidoNoDia(livroRef, e, "2026-11-24"), [
+    { tipo: "plano", ref: "Falso 1", titulo: "T1" },
+    { tipo: "avulsa", ref: "Salmo 23", titulo: "Leitura avulsa" },
+  ]);
+  assert.deepEqual(oQueFoiLidoNoDia(livroRef, e, "2026-11-23"), []);
+});
+
+test("dataDoDiaDaSemana devolve a data de cada bolinha", () => {
+  assert.equal(dataDoDiaDaSemana(dia(25), 0), "2026-11-22");
+  assert.equal(dataDoDiaDaSemana(dia(25), 6), "2026-11-28");
+});

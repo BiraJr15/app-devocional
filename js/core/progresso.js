@@ -32,15 +32,37 @@ export function inicioDaSemana(hoje) {
   return dataLocal(d);
 }
 
-// 7 posições, domingo a sábado: true se houve leitura naquele dia.
-export function diasDaSemana(estado, hoje) {
-  const domingo = inicioDaSemana(hoje);
-  const dias = Array(7).fill(false);
-  for (const { data } of Object.values(estado.concluidas)) {
-    const i = diasEntre(domingo, data);
-    if (i >= 0 && i < 7) dias[i] = true;
-  }
+// Datas (AAAA-MM-DD) com alguma leitura: do plano ou avulsa.
+export function diasComLeitura(estado) {
+  const dias = new Set(Object.values(estado.concluidas).map((c) => c.data));
+  for (const a of estado.avulsas ?? []) dias.add(a.data);
   return dias;
+}
+
+export function leuNoDia(estado, data) {
+  return diasComLeitura(estado).has(data);
+}
+
+// Data da bolinha i (0 = domingo) da semana de "hoje".
+export function dataDoDiaDaSemana(hoje, i) {
+  return dataLocal(new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate() - hoje.getDay() + i));
+}
+
+// 7 posições, domingo a sábado: true se houve leitura (plano ou avulsa) naquele dia.
+export function diasDaSemana(estado, hoje) {
+  const dias = diasComLeitura(estado);
+  return Array.from({ length: 7 }, (_, i) => dias.has(dataDoDiaDaSemana(hoje, i)));
+}
+
+// O que foi lido num dia: leituras do plano (na ordem do livro) e avulsas.
+export function oQueFoiLidoNoDia(livro, estado, data) {
+  const plano = livro.leituras
+    .filter((l) => estado.concluidas[l.id]?.data === data)
+    .map((l) => ({ tipo: "plano", ref: l.ref, titulo: l.titulo }));
+  const avulsas = (estado.avulsas ?? [])
+    .filter((a) => a.data === data)
+    .map((a) => ({ tipo: "avulsa", ref: a.oque, titulo: "Leitura avulsa" }));
+  return [...plano, ...avulsas];
 }
 
 // Número do capítulo, se esta leitura fechou o capítulo; senão null.
@@ -88,10 +110,10 @@ export function leiturasDeHoje(livro, estado, hoje) {
   return livro.leituras.filter((l) => estado.concluidas[l.id]?.data === hojeTexto);
 }
 
-// Quantos dias seguidos com leitura, terminando hoje.
+// Quantos dias seguidos com leitura (plano ou avulsa), terminando hoje.
 // Se ainda não leu hoje mas leu ontem, a sequência continua valendo.
 export function sequenciaDeDias(estado, hoje) {
-  const dias = new Set(Object.values(estado.concluidas).map((c) => c.data));
+  const dias = diasComLeitura(estado);
   const d = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate());
   if (!dias.has(dataLocal(d))) d.setDate(d.getDate() - 1);
   let total = 0;
