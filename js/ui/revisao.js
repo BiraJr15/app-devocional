@@ -2,19 +2,21 @@
 import { el, irPara, getEstado, setEstado, livroAtual, avisar } from "../app.js";
 import { entradasDaSemana, inicioDaSemana } from "../core/progresso.js";
 import { dataCurta } from "../core/datas.js";
+import { avulsasDaSemana } from "../core/avulsas.js";
 
 export function render(raiz) {
   const hoje = new Date();
   const estado = getEstado();
   const entradas = entradasDaSemana(livroAtual(), estado, hoje);
   const chave = inicioDaSemana(hoje);
-  const versiculos = entradas.map((e) => e.respostas.versiculo).filter((v) => v?.trim());
+  const avulsas = avulsasDaSemana(estado, hoje);
+  const versiculos = [...entradas.map((e) => e.respostas.versiculo), ...avulsas.map((a) => a.versiculo)].filter((v) => v?.trim());
 
   const topo = el("div", { class: "topo" },
     el("button", { class: "link", onclick: () => irPara("inicio") }, "Início"),
   );
 
-  if (!entradas.length) {
+  if (!entradas.length && !avulsas.length) {
     raiz.append(topo, el("h1", {}, "Revisão da semana"),
       el("p", { class: "vazio" }, "Ainda não há leituras nesta semana. Que tal começar hoje?"),
       el("button", { class: "primario largo", onclick: () => irPara("inicio") }, "Ir para a leitura de hoje"));
@@ -27,7 +29,7 @@ export function render(raiz) {
   raiz.append(
     topo,
     el("h1", {}, "Revisão da semana"),
-    el("p", { class: "leve" }, `${entradas.length} ${entradas.length === 1 ? "leitura" : "leituras"} nos últimos 7 dias.`),
+    el("p", { class: "leve" }, `${entradas.length} ${entradas.length === 1 ? "leitura do plano" : "leituras do plano"}${avulsas.length ? ` e ${avulsas.length} ${avulsas.length === 1 ? "avulsa" : "avulsas"}` : ""} nos últimos 7 dias.`),
     entradas.map(({ leitura, data, respostas }) =>
       el("div", { class: "entrada" },
         el("span", { class: "leve" }, dataCurta(data)), " ",
@@ -35,6 +37,15 @@ export function render(raiz) {
         respostas.aprendi && el("p", {}, `Aprendi: ${respostas.aprendi}`),
         respostas.praticar && el("p", {}, `Pratiquei: ${respostas.praticar}`),
       ),
+    ),
+    avulsas.length > 0 && el("section", {},
+      el("h2", { style: "margin-top:1.5rem" }, "Outras leituras da semana"),
+      avulsas.map((a) => el("div", { class: "entrada" },
+        el("span", { class: "leve" }, dataCurta(a.data)), " ",
+        el("strong", {}, a.oque),
+        a.motivo && el("p", {}, a.motivo),
+        a.anotacao && el("p", {}, a.anotacao),
+      )),
     ),
     versiculos.length > 0 && el("section", {},
       el("h2", { style: "margin-top:1.5rem" }, "Versículos que guardei"),

@@ -6,8 +6,11 @@ import * as inicio from "./ui/inicio.js";
 import * as leitura from "./ui/leitura.js";
 import * as diario from "./ui/diario.js";
 import * as revisao from "./ui/revisao.js";
+import * as plano from "./ui/plano.js";
+import * as avulsa from "./ui/avulsa.js";
+import * as outras from "./ui/outras.js";
 
-const telas = { inicio, leitura, diario, revisao };
+const telas = { inicio, leitura, diario, revisao, plano, avulsa, outras };
 const carga = carregarComAviso();
 let estado = carga.estado;
 
@@ -15,11 +18,20 @@ export function getEstado() {
   return estado;
 }
 
+// Devolve true se salvou no aparelho (telas com formulário só fecham quando salvou).
 export function setEstado(novo) {
   estado = novo;
-  if (!salvarEstado(estado)) {
-    avisar("Não foi possível salvar neste aparelho. Exporte seu diário para não perder.");
-  }
+  const ok = salvarEstado(estado);
+  if (!ok) avisar("Não foi possível salvar neste aparelho. Exporte seu diário para não perder.");
+  return ok;
+}
+
+// Salva primeiro no aparelho e só depois troca o estado em memória.
+// Se não conseguir salvar, nada muda (o formulário continua aberto com o texto).
+export function tentarSalvar(novo) {
+  if (!salvarEstado(novo)) return false;
+  estado = novo;
+  return true;
 }
 
 export function livroAtual() {

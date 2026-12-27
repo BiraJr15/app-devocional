@@ -1,16 +1,36 @@
 // Guarda o estado do app no próprio aparelho (localStorage).
 const CHAVE = "devocional:v1";
 
+// v2 acrescentou "avulsas" e "desafios". Estados antigos ganham esses campos
+// vazios ao carregar; nada do que já existia muda.
 export function estadoInicial() {
-  return { versao: 1, livroAtual: "Mateus", ultimaVisita: null, concluidas: {}, revisoes: {} };
+  return {
+    versao: 1, livroAtual: "Mateus", ultimaVisita: null, concluidas: {}, revisoes: {},
+    avulsas: [], desafios: {},
+  };
 }
 
 function ehObjeto(v) {
   return v !== null && typeof v === "object" && !Array.isArray(v);
 }
 
+function avulsaValida(a) {
+  return ehObjeto(a) && typeof a.id === "string" && typeof a.oque === "string"
+    && /^\d{4}-\d{2}-\d{2}$/.test(a.data ?? "");
+}
+
+// Só a parte principal (v1) decide se os dados são válidos.
 function valido(e) {
   return ehObjeto(e) && e.versao === 1 && ehObjeto(e.concluidas);
+}
+
+// Campos novos (v2) com defeito nunca derrubam o resto: avulsa ruim é descartada
+// e "desafios" ruim vira vazio. O progresso antigo fica intacto.
+function normalizar(e) {
+  const base = { ...estadoInicial(), ...e };
+  base.avulsas = Array.isArray(e.avulsas) ? e.avulsas.filter(avulsaValida) : [];
+  base.desafios = ehObjeto(e.desafios) ? e.desafios : {};
+  return base;
 }
 
 // Lê o localStorage dentro do try: em alguns navegadores, só acessar já dá erro.
@@ -26,7 +46,7 @@ export function carregarComAviso(store) {
     texto = s.getItem(CHAVE);
     if (!texto) return { estado: estadoInicial(), recuperado: false };
     const e = JSON.parse(texto);
-    if (valido(e)) return { estado: { ...estadoInicial(), ...e }, recuperado: false };
+    if (valido(e)) return { estado: normalizar(e), recuperado: false };
   } catch {
     if (texto === null) return { estado: estadoInicial(), recuperado: false };
   }
@@ -62,5 +82,5 @@ export function importarEstado(texto) {
     throw new Error("Arquivo de backup inválido");
   }
   if (!valido(e)) throw new Error("Arquivo de backup inválido");
-  return { ...estadoInicial(), ...e };
+  return normalizar(e);
 }

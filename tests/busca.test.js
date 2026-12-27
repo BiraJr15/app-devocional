@@ -27,3 +27,13 @@ test("filtrar ignora maiúsculas e acentos", () => {
 test("busca vazia devolve tudo", () => {
   assert.equal(filtrarEntradas(todasEntradas(livro, estado), "  ").length, 2);
 });
+
+import { entradasDoDiario } from "../js/core/busca.js";
+
+test("diário junta leituras do plano e avulsas, mais recente primeiro, e busca nas duas", () => {
+  const e = { ...estado, avulsas: [{ id: "av-1", oque: "Efésios 1-6", data: "2026-11-21", motivo: "Pregação do pastor", anotacao: "", versiculo: "", criadoEm: "2026-11-21" }] };
+  const todas = entradasDoDiario(livro, e);
+  assert.deepEqual(todas.map((x) => x.tipo), ["plano", "avulsa", "plano"]);
+  assert.deepEqual(filtrarEntradas(todas, "pregacao").map((x) => x.tipo), ["avulsa"]);
+  assert.deepEqual(filtrarEntradas(todas, "jesus").map((x) => x.leitura.id), ["mt-01"]);
+});

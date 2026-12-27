@@ -1,18 +1,21 @@
 // Tela Meu diário: tudo o que você já escreveu, com busca e backup.
 import { el, irPara, getEstado, setEstado, livroAtual, avisar } from "../app.js";
-import { todasEntradas, filtrarEntradas } from "../core/busca.js";
+import { entradasDoDiario, filtrarEntradas } from "../core/busca.js";
+import { desafioCumprido } from "../core/devocional.js";
+import { cartao as cartaoAvulsa } from "./outras.js";
+import devocionais from "../../conteudo/devocionais-mateus.js";
 import { exportarEstado, importarEstado } from "../core/storage.js";
 import { dataLocal, dataCurta } from "../core/datas.js";
 
 export function render(raiz) {
-  const entradas = todasEntradas(livroAtual(), getEstado());
+  const entradas = entradasDoDiario(livroAtual(), getEstado());
   const lista = el("div", {});
-  const busca = el("input", { type: "search", placeholder: "Buscar no diário", "aria-label": "Buscar no diário" });
+  const busca = el("input", { type: "search", placeholder: "Buscar (leituras do plano e avulsas)", "aria-label": "Buscar no diário" });
 
   const desenhar = () => {
     const achadas = filtrarEntradas(entradas, busca.value);
     lista.replaceChildren(
-      ...(achadas.length ? achadas.map(cartao) : [el("p", { class: "vazio" },
+      ...(achadas.length ? achadas.map((e) => (e.tipo === "avulsa" ? cartaoAvulsa(e.avulsa, "diario") : cartao(e))) : [el("p", { class: "vazio" },
         entradas.length ? "Nada encontrado com essa palavra." : "Seu diário ainda está vazio. Faça a leitura de hoje e suas respostas aparecem aqui.")]),
     );
   };
@@ -22,6 +25,7 @@ export function render(raiz) {
   raiz.append(
     el("div", { class: "topo" },
       el("button", { class: "link", onclick: () => irPara("inicio") }, "Início"),
+      el("button", { class: "link", onclick: () => irPara("outras") }, "Outras leituras"),
     ),
     el("h1", {}, "Meu diário"),
     entradas.length > 0 && busca,
@@ -35,12 +39,14 @@ export function render(raiz) {
 }
 
 function cartao({ leitura, data, respostas }) {
+  const desafio = desafioCumprido(getEstado(), leitura.id) && devocionais[leitura.id]?.desafio;
   return el("button", { class: "entrada", onclick: () => irPara("leitura", { id: leitura.id, passo: 4, voltar: "diario" }) },
     el("span", { class: "leve" }, dataCurta(data)), " ",
     el("strong", {}, leitura.ref),
     el("p", {}, leitura.titulo),
     respostas.praticar && el("p", {}, `Vou praticar: ${respostas.praticar}`),
     respostas.versiculo && el("p", { class: "versiculo" }, respostas.versiculo),
+    desafio && el("p", { class: "desafio-feito" }, `Desafio cumprido: ${desafio}`),
     el("span", { class: "editar" }, "Toque para ver ou editar"),
   );
 }
